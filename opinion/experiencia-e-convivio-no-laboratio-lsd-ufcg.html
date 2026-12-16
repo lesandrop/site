@@ -80,13 +80,9 @@
 
   <p>Por <strong>Lesandro Ponciano</strong> <a href="https://orcid.org/0000-0002-5724-0094" aria-label="View ORCID record"> <img src="../img/ORCID-iD_icon_24x24.png" alt="ORCID iD" style="display:inline-block; margin:0; padding:0; vertical-align:middle; max-width:100%; height:auto;"/></a>, em 16 de dezembro de 2026.</p>
 
-  <p>
-    Quando pensamos em um laboratório de pesquisa na área de Ciência da Computação, a primeira imagem que costuma vir à mente é a de servidores, linhas de código, artigos científicos e prazos apertados. No entanto, quem já passou por um ambiente assim sabe que um laboratório é muito mais do que um espaço físico equipado com tecnologia. Ele funciona como um lugar de formação humana, troca de saberes, desafios compartilhados e, acima de tudo, de <strong>experiência e convívio</strong>. Trabalhar em um laboratório significa aprender a lidar com o desconhecido, celebrar pequenas descobertas no café da tarde, superar frustrações de experimentos que falham e construir laços que atravessam décadas.
-  </p>
+  <p>Quando pensamos em um laboratório de pesquisa na área de Ciência da Computação, a primeira imagem que costuma vir à mente é a de servidores, linhas de código, artigos científicos e prazos apertados. No entanto, quem já passou por um ambiente assim sabe que um laboratório é muito mais do que um espaço físico equipado com tecnologia. Ele funciona como um lugar de formação humana, troca de saberes, desafios compartilhados e, acima de tudo, de <strong>experiência e convívio</strong>. Trabalhar em um laboratório significa aprender a lidar com o desconhecido, celebrar pequenas descobertas no café da tarde, superar frustrações de experimentos que falham e construir laços que atravessam décadas.</p>
 
-  <p>
-    Ao longo da minha trajetória, percebi que o espaço onde investigamos molda profundamente a maneira como enxergamos a ciência. A liberdade para explorar ferramentas e testar ideias, algo que vivencio desde as <a href="blog/2020-06-25_O-primeiro-laboratorio-de-pesquisa-em-que-atuei.html">primeiras experiências investigativas na infância</a> e que se consolidou na pós-graduação, ganha outra dimensão quando ocorre de forma coletiva. Na pesquisa científica, a imersão no contexto local, nas conversas informais e no acompanhamento do que os colegas estão estudando tem um efeito decisivo sobre nossas escolhas e sobre o <a href="casos-questao-pesquisa-mestrado.html">amadurecimento das questões de pesquisa</a>.
-  </p>
+  <p>Ao longo da minha trajetória, percebi que o espaço onde investigamos molda profundamente a maneira como enxergamos a ciência. A liberdade para explorar ferramentas e testar ideias, algo que vivencio desde as <a href="blog/2020-06-25_O-primeiro-laboratorio-de-pesquisa-em-que-atuei.html">primeiras experiências investigativas na infância</a> e que se consolidou na pós-graduação, ganha outra dimensão quando ocorre de forma coletiva. Na pesquisa científica, a imersão no contexto local, nas conversas informais e no acompanhamento do que os colegas estão estudando tem um efeito decisivo sobre nossas escolhas e sobre o <a href="casos-questao-pesquisa-mestrado.html">amadurecimento das questões de pesquisa</a>.</p>
 
   <p>
     Um exemplo marcante dessa dinâmica é o <a href="https://www.lsd.ufcg.edu.br/"><strong>Laboratório de Sistemas Distribuídos (LSD)</strong></a> da <a href="https://portal.ufcg.edu.br/">Universidade Federal de Campina Grande (UFCG)</a>. Ao longo de 30 anos de história, o LSD/UFCG consolidou-se não apenas como referência nacional e internacional em pesquisa e desenvolvimento, mas também como uma comunidade acolhedora. Das primeiras gerações nos anos 1990, passando pela época das grades computacionais e pelos projetos de cooperação internacional com a Europa, até as pesquisas atuais em Ciência de Dados e Inteligência Artificial, o laboratório sempre teve como marca registrada uma cultura leve, colaborativa e profundamente humana.
@@ -96,18 +92,43 @@
     No meio científico, o distanciamento temporal é um aliado valioso para compreender o que realmente permanece após a entrega de uma dissertação, de uma tese ou de um sistema. Muitas vivências cotidianas não cabem nos textos acadêmicos formais, embora sejam justamente elas que sustentam a produção do conhecimento. Foi pensando em registrar e compartilhar essa dimensão humana que idealizei e conduzi a série <strong>"Nos Corredores do Laboratório"</strong>, publicada no <a href="https://www.youtube.com/playlist?list=PLBn-x4D0Ywxo">canal do LSD/UFCG no YouTube</a>.
   </p>
 
-  <div style="text-align: center;">
-    <iframe
-      width="800"
-      height="450"
-      src="https://www.youtube.com/embed/videoseries?list=PLBn-x4D0Ywxo"
-      title="Nos Corredores do Laboratório - Playlist LSD/UFCG"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen>
-    </iframe>
+<div id="player-lsd" style="max-width: 800px; margin: 0 auto;">
+  <iframe
+    id="video-principal"
+    width="800"
+    height="450"
+    style="width: 100%; max-width: 800px; height: 450px;"
+    src="https://www.youtube.com/embed/videoseries?list=PLBn-x4D0Ywxo"
+    title="Nos Corredores do Laboratório - Playlist LSD/UFCG"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 15px; text-align: left;">
+    <button type="button" onclick="trocarVideo('aBINQWHKyyk')" style="cursor: pointer; padding: 8px; border: 1px solid #ddd; background: #f9f9f9;">
+      <strong>Episódio 1</strong><br>
+      <small>Histórias e Vivências de Pesquisador em Computação no Brasil.</small>
+    </button>
+    <button type="button" onclick="trocarVideo('oy8VcwHCpgU')" style="cursor: pointer; padding: 8px; border: 1px solid #ddd; background: #f9f9f9;">
+      <strong>Episódio 2</strong><br>
+      <small>Como a Inteligência Artificial está mudando o trabalho científico</small>
+    </button>
+    <button type="button" onclick="trocarVideo('zdQfXwzklkA')" style="cursor: pointer; padding: 8px; border: 1px solid #ddd; background: #f9f9f9;">
+      <strong>Episódio 3</strong><br>
+      <small>O Fantasma do LSD/UFCG</small>
+    </button>
   </div>
+</div>
+
+<script>
+  function trocarVideo(videoId) {
+    const iframe = document.getElementById("video-principal");
+    iframe.src = "https://www.youtube.com/embed/" + videoId + "?list=PLBn-x4D0Ywxo";
+  }
+</script>
+
 
   <p>
     Ao longo de oito episódios, reunimos diferentes vozes e perspectivas que ajudaram a construir, e que hoje mantêm vivo, o cotidiano do laboratório:
@@ -147,7 +168,11 @@
 <p>
     Ao longo de 2026, alcançamos a marca de 28 publicações no Pensadouro LSD. Nesses textos, registramos os bastidores e as reflexões das <em>Conversas LSD</em>, complementamos os vídeos da série <em>Nos Corredores do Laboratório</em>, apresentamos pesquisas em andamento e compartilhamos as jornadas pessoais de quem constrói o laboratório. Escrever e publicar com essa constância foi uma experiência extremamente satisfatória, pois mostrou como a escrita reflexiva fortalece a identidade do grupo e cria uma memória coletiva acessível tanto para novos estudantes quanto para a comunidade externa.
   </p>
-
+    
+<p>
+  Por fim, trouxemos de volta também o site do LSD/UFCG, que já há alguns anos estava "vazio", apenas com uma página de contato. O site é um projeto tão interessante que certamente receberá uma discussão própria no Pensadouro LSD. Dentre as várias coisas interessantes que lá estão, destaca-se a integração dele com as demais presenças online do laboratório. O site funciona como a presença digital mais formal e institucional do laboratório, trazendo informações importantes, como sua institucionalização na UFCG e a longa história de mais de 30 anos. Ainda assim, ele não deixa de dialogar com os espaços digitais em que o laboratório constrói a sua identidade online, que são o canal do YouTube e o Pensadouro LSD no Substack. A página principal do site traz em destaque as últimas publicações do blog e uma playlist com uma seleção de vídeos do canal do YouTube que apresentam o laboratório e dão um aperitivo sobre como ele funciona, vídeos esses que podem ser especialmente relevantes para quem busca informações mais gerais sobre o laboratório. Então, toda vez que a playlist é atualizada no canal do YouTube e o Pensadouro tem uma nova publicação, o site do laboratório se atualiza e transmite ao visitante uma visão mais atual.
+</p>
+    
   <p>
     Olhar para esses registros audiovisuais e textuais em conjunto revela como um laboratório de pesquisa funciona como um organismo vivo. Enquanto as tecnologias investigadas se transformam a cada década, saindo da computação em grade para a ciência cidadã e chegando aos <a href="ia-conquista-universo-digital.html">modelos atuais de inteligência artificial</a>, os elementos que tornam a jornada científica prazerosa permanecem os mesmos: a curiosidade genuína, o diálogo aberto entre gerações e o apoio mútuo nos momentos de incerteza.
   </p>
