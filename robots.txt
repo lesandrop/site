@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://lesandrop.github.io/site/sitemaps/basicURLlist.txt
+Sitemap: https://lesandrop.github.io/site/sitemaps/sitemap.xml
