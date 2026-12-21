@@ -92,7 +92,7 @@
   "series": [
     {
       "id": "tempos-ruidosos",
-      "order": 1,
+      "order": 3,
       "totalPlanned": 5,
       "status": "completed",
       "period": "2026",
@@ -105,6 +105,22 @@
         "en": "A 5-part essay series on fleeting trends, the fragmentation of life, the decline of the will to know, seductive illusions, and hypothetical futures."
       },
       "category": "tecnologia-sociedade"
+    },
+    {
+      "id": "dez-doutorado",
+      "order": 1,
+      "totalPlanned": 2,
+      "status": "completed",
+      "period": "2025-2026",
+      "title": {
+        "pt": "Dez anos da defesa do doutorado",
+        "en": "Ten years since the PhD thesis defense"
+      },
+      "description": {
+        "pt": "Série de análises e relatos de experiências sobre os 10 anos da defesa do meu doutorado e o que aconteceu depois.",
+        "en": "A series of analyses and experiences reflecting on the 10 years since my doctoral defense and what has happened since."
+      },
+      "category": "ciencia-educacao"
     },
     {
       "id": "dia-mudancas-climaticas",
@@ -146,7 +162,7 @@
       "id": "um-ano-no-lsd-ufcg",
       "type": "essay",
       "category": "ciencia-educacao",
-      "series": null,
+      "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
         "lsd-ufcg",
@@ -445,7 +461,7 @@
       "id": "engagement-beyond-clicks-and-likes",
       "type": "research",
       "category": "ciencia-educacao",
-      "series": null,
+      "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
         "engajamento",
@@ -724,8 +740,8 @@
     {
       "id": "phd-10-years-after",
       "type": "essay",
-      "category": "acontecimentos-eventos",
-      "series": null,
+      "category": "ciencia-educacao",
+      "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
         "doutorado",
