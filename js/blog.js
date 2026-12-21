@@ -194,11 +194,8 @@
         state.sort = s;
         state.manualSort = true;
       } else if (s === "series") {
-        state.sort = "oldest";
-        state.manualSort = true;
+        state.sort = "newest";
       }
-    } else if (state.series) {
-      state.sort = "oldest";
     }
 
     let payload = null;
@@ -312,7 +309,7 @@
             state.series = id;
             state.category = "";
             state.tag = "";
-            if (!state.manualSort) state.sort = "oldest";
+            if (!state.manualSort) state.sort = "newest";
           }
           renderAll({ scrollToToolbar: Boolean(state.series) });
         });
@@ -630,7 +627,7 @@
         btn.addEventListener("click", () => {
           state.series = btn.getAttribute("data-card-series");
           state.category = "";
-          if (!state.manualSort) state.sort = "oldest";
+          if (!state.manualSort) state.sort = "newest";
           renderAll({ scrollToToolbar: true });
         });
       });
@@ -688,7 +685,7 @@
         categoryMap = new Map((data.categories || []).map((c) => [c.id, c]));
         seriesMap = new Map((data.series || []).map((s) => [s.id, s]));
 
-        /* Posição temporal (1..N) calculada sobre todo o acervo, preservando a ordem entre idiomas */
+        /* Posição temporal crescente (1..N, mais antigo = 1) calculada sobre todo o acervo */
         seriesRankMap = new Map();
         const postsBySeries = new Map();
         (data.posts || []).forEach((p) => {
