@@ -1,0 +1,1887 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Fonte única de metadados do Blog Academizando (PT e EN). Alimenta as listagens opinion/academizando.html e opinion/academizando-global-essays.html, além do bloco recente da Home, e mantém todos os campos necessários para futura geração automática de feed.xml e feed-en.xml.",
+  "site": {
+    "baseUrl": "https://lesandrop.github.io/site",
+    "defaultAuthor": "Lesandro Ponciano"
+  },
+  "rssChannels": {
+    "pt": {
+      "title": "Blog Academizando",
+      "link": "https://lesandrop.github.io/site/opinion/index.html",
+      "selfUrl": "https://lesandrop.github.io/site/feed.xml",
+      "language": "pt-BR",
+      "description": "Ciência, educação e reflexões sociais",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/lesandro-ponciano-icon.png",
+        "width": 96,
+        "height": 96,
+        "title": "Blog Academizando",
+        "link": "https://lesandrop.github.io/site/opinion/index.html"
+      }
+    },
+    "en": {
+      "title": "Blog Academizando - Global Essays",
+      "link": "https://lesandrop.github.io/site/opinion/academizando-global-essays.html",
+      "selfUrl": "https://lesandrop.github.io/site/feed-en.xml",
+      "language": "en",
+      "description": "Science, education and social reflections",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/lesandro-ponciano-icon.png",
+        "width": 96,
+        "height": 96,
+        "title": "Blog Academizando",
+        "link": "https://lesandrop.github.io/site/opinion/academizando-global-essays.html"
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "tecnologia-sociedade",
+      "order": 1,
+      "label": {
+        "pt": "Tecnologia e Sociedade",
+        "en": "Technology and Society"
+      },
+      "description": {
+        "pt": "Inteligência artificial, redes digitais, algoritmos e impactos culturais da tecnologia.",
+        "en": "Artificial intelligence, digital networks, algorithms, and cultural impacts of technology."
+      },
+      "color": "#097DD5"
+    },
+    {
+      "id": "literatura-cultura",
+      "order": 2,
+      "label": {
+        "pt": "Literatura e Cultura",
+        "en": "Literature and Culture"
+      },
+      "description": {
+        "pt": "Leituras, personagens, poesia, memória e reflexões humanísticas.",
+        "en": "Books, characters, poetry, memory, and humanistic reflections."
+      },
+      "color": "#8B4A3A"
+    },
+    {
+      "id": "ciencia-educacao",
+      "order": 3,
+      "label": {
+        "pt": "Ciência e Educação",
+        "en": "Science and Education"
+      },
+      "description": {
+        "pt": "Prática científica, ciência cidadã, pesquisa acadêmica, ensino e extensão.",
+        "en": "Scientific practice, citizen science, academic research, teaching, and outreach."
+      },
+      "color": "#24745C"
+    },
+    {
+      "id": "acontecimentos-eventos",
+      "order": 4,
+      "label": {
+        "pt": "Acontecimentos e eventos",
+        "en": "Events and happenings"
+      },
+      "description": {
+        "pt": "Datas marcantes, seminários, palestras, retrospectivas, marcos pessoais e eventos climáticos.",
+        "en": "Key dates, seminars, talks, annual recaps, milestones, and climate events."
+      },
+      "color": "#9A6700"
+    }
+  ],
+  "series": [
+    {
+      "id": "tempos-ruidosos",
+      "order": 1,
+      "totalPlanned": 5,
+      "status": "completed",
+      "period": "2026",
+      "title": {
+        "pt": "Tempos Ruidosos",
+        "en": "Noisy Times"
+      },
+      "description": {
+        "pt": "Série em 5 ensaios sobre trends, fragmentação da vida, declínio do querer saber, ilusão de competência e futuros hipotéticos.",
+        "en": "A 5-part essay series on fleeting trends, the fragmentation of life, the decline of the will to know, seductive illusions, and hypothetical futures."
+      },
+      "category": "tecnologia-sociedade"
+    },
+    {
+      "id": "dia-mudancas-climaticas",
+      "order": 2,
+      "totalPlanned": null,
+      "status": "ongoing",
+      "period": "2024–2026",
+      "title": {
+        "pt": "Dia Nacional de Conscientização sobre as Mudanças Climáticas",
+        "en": "National Climate Change Awareness Day"
+      },
+      "description": {
+        "pt": "Acompanhamento anual do 16 de março no Brasil, entre legislação, educação ambiental e inércia política.",
+        "en": "Annual reflections on March 16 in Brazil, examining legislation, environmental education, and political inertia."
+      },
+      "category": "acontecimentos-eventos"
+    }
+  ],
+  "formats": {
+    "video": {
+      "pt": "Vídeo",
+      "en": "Video"
+    },
+    "dataset": {
+      "pt": "Dataset",
+      "en": "Dataset"
+    },
+    "slides": {
+      "pt": "Slides",
+      "en": "Slides"
+    },
+    "podcast": {
+      "pt": "Podcast",
+      "en": "Podcast"
+    }
+  },
+  "posts": [
+    {
+      "id": "um-ano-no-lsd-ufcg",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "lsd-ufcg",
+        "trajetoria",
+        "clima",
+        "alertas-publicos",
+        "seca"
+      ],
+      "formats": [],
+      "featured": true,
+      "date": "2026-12-18",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Um Ano no LSD/UFCG Dez Anos Após o Doutorado",
+          "description": "Balanço de um ano como pesquisador visitante no LSD/UFCG, dez anos após a defesa do doutorado: a série Nos Corredores do Laboratório, a reativação do Pensadouro LSD, a revitalização do site institucional e as frentes de pesquisa aplicada em mudanças climáticas, alertas públicos (Pulso do Sistema de Alertas Brasileiro) e seca (Combined Drought Indicator).",
+          "url": "https://lesandrop.github.io/site/opinion/um-ano-no-lsd-ufcg-dez-anos-apos-doutorado.html",
+          "guid": "https://lesandrop.github.io/site/opinion/um-ano-no-lsd-ufcg-dez-anos-apos-doutorado.html",
+          "path": "./um-ano-no-lsd-ufcg-dez-anos-apos-doutorado.html",
+          "pubDateRfc822": "Fri, 18 Dec 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "etienne-beaulieu-tres",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "literatura-francesa",
+        "valerie-perrin",
+        "romance",
+        "personagens"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-11-14",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O que vejo em Étienne Beaulieu?",
+          "description": "Nesta análise pessoal sobre o romance \"Três\", da autora francesa Valérie Perrin, examina-se a trajetória de Étienne Beaulieu, o menos óbvio entre os três protagonistas da obra. O texto explora os recursos narrativos do livro (como a alternância temporal e a mistura entre ficção e realidade) para refletir sobre as contradições, a aparente normalidade e o papel silencioso de Étienne como cola emocional do grupo. Por fim, propõe-se uma leitura sobre como a identidade humana e o sofrimento são moldados não por um único evento excepcional, mas pelo acúmulo de pequenas marcas ao longo da vida.",
+          "url": "https://lesandrop.github.io/site/opinion/o-que-vejo-em-etienne-beaulieu.html",
+          "guid": "https://lesandrop.github.io/site/opinion/o-que-vejo-em-etienne-beaulieu.html",
+          "path": "./o-que-vejo-em-etienne-beaulieu.html",
+          "pubDateRfc822": "Sat, 14 Nov 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "tempos-ruidosos-5",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": "tempos-ruidosos",
+      "seriesOrder": 5,
+      "tags": [
+        "ruido-digital",
+        "futuros",
+        "ia",
+        "assimetria"
+      ],
+      "formats": [],
+      "featured": true,
+      "date": "2026-11-07",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Tempos Ruidosos 5: Futuros Hipotéticos",
+          "description": "No ensaio de encerramento da série \"Tempos Ruidosos\", aborda-se a impossibilidade de prever o futuro em meio à instabilidade contemporânea e analisam-se três hipóteses para a evolução dos fenômenos sociais nos próximos anos: a hipótese do declínio, a hipótese da elitização e a hipótese do progresso. O texto examina o debate entre aceleracionistas, doomeristas e defensores de dilemas tecnológicos, propondo também uma leitura em estágios evolutivos. Por fim, aponta-se a elitização, caracterizada pela assimetria de poder e conhecimento entre quem produz o ruído e quem o consome, como o cenário reestruturador mais provável no horizonte social.",
+          "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-5-futuros-hipoteticos.html",
+          "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-5-futuros-hipoteticos.html",
+          "path": "./tempos-ruidosos-5-futuros-hipoteticos.html",
+          "pubDateRfc822": "Sat, 07 Nov 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Noisy Times 5: Hypothetical Futures",
+          "description": "In the final essay of the \"Noisy Times\" series, the text explores the impossibility of predicting the future amidst contemporary instability and analyzes three potential hypotheses for social evolution in the coming years: decline, elitization, and progress. The essay examines the debate between accelerationists, doomerists, and technological determinists, while also proposing an evolutionary-stage perspective. Ultimately, it points to elitization—characterized by an asymmetry of power and knowledge between those who produce the noise and those who consume it—as the most probable restructuring scenario on the social horizon.",
+          "url": "https://lesandrop.github.io/site/opinion/noisy-times-5-hypothetical-futures.html",
+          "guid": "https://lesandrop.github.io/site/opinion/noisy-times-5-hypothetical-futures.html",
+          "path": "./noisy-times-5-hypothetical-futures.html",
+          "pubDateRfc822": "Sat, 07 Nov 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "tempos-ruidosos-4",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": "tempos-ruidosos",
+      "seriesOrder": 4,
+      "tags": [
+        "ruido-digital",
+        "pensamento-critico",
+        "ia",
+        "ensino-superior",
+        "engajamento"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-10-03",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Tempos Ruidosos 4: A Sedutora Ilusão",
+          "description": "Uma reflexão sobre a corrosão da capacidade de pensamento crítico e a busca por atalhos confortáveis em uma sociedade pautada por experiências rasas. O ensaio discute a ilusão de competência diante da inteligência artificial, o retorno à retórica emocional em detrimento da lógica, a degradação e mercantilização do ensino superior (onde a satisfação imediata do \"delivery\" substitui o trabalho árduo do cultivo do saber) e a fragilidade das métricas digitais de engajamento. Ao analisar como a distorção do ambiente virtual transborda para a realidade física, o texto alerta para os perigos do viés cognitivo, da perda da memória histórica e de um silencioso declínio civilizatório.",
+          "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-4-sedutora-ilusao.html",
+          "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-4-sedutora-ilusao.html",
+          "path": "./tempos-ruidosos-4-sedutora-ilusao.html",
+          "pubDateRfc822": "Sat, 03 Oct 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Noisy Times 4: The Seductive Illusion",
+          "description": "A reflection on the corrosion of critical thinking capacity and the search for comfortable shortcuts in a society guided by shallow experiences. The essay discusses the illusion of competence in the face of artificial intelligence, the return to emotional rhetoric at the expense of logic, the degradation of higher education (where the immediate satisfaction of a \"delivery\" replaces the arduous work of cultivating knowledge), and the fragility of digital engagement metrics. By analyzing how the distortion of the virtual environment overflows into physical reality, the text warns of the dangers of cognitive bias, the loss of historical memory, and a silent civilizational decline.",
+          "url": "https://lesandrop.github.io/site/opinion/noisy-times-4-the-seductive-illusion.html",
+          "guid": "https://lesandrop.github.io/site/opinion/noisy-times-4-the-seductive-illusion.html",
+          "path": "./noisy-times-4-the-seductive-illusion.html",
+          "pubDateRfc822": "Sat, 03 Oct 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "tempos-ruidosos-3",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": "tempos-ruidosos",
+      "seriesOrder": 3,
+      "tags": [
+        "ruido-digital",
+        "pensamento-critico",
+        "imediatismo",
+        "bets",
+        "metodo-cientifico"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-09-09",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Tempos Ruidosos 3: O Declínio do Querer Saber",
+          "description": "O que se observa em uma sociedade quando as pessoas começam a tratar suas decisões e seu futuro como uma aposta ou um jogo de tentativa e erro? O texto aborda o declínio do \"querer saber\" e o crescimento da cultura do imediatismo, que substitui o planejamento, a reflexão e a observação pela lógica perigosa do \"tudo ou nada\". Desde as salas de aula onde alunos tentam a sorte nas avaliações sem estudar, passando pela febre dos jogos de aposta (bets) e ilusões de sucesso instantâneo nas redes, até os impactos da busca cega por dados na pesquisa científica, o ensaio discute à retomada do pensamento crítico, da observação atenta e do método científico para evitar o caos e compreender o desconhecido.",
+          "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-3-declinio-querer-saber.html",
+          "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-3-declinio-querer-saber.html",
+          "path": "./tempos-ruidosos-3-declinio-querer-saber.html",
+          "pubDateRfc822": "Wed, 09 Sep 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Noisy Times 3: The Decline of the Will to Know",
+          "description": "What happens to a society when people begin treating their decisions and future as a gamble or a game of trial and error? The text addresses the decline of the \"will to know\" and the growth of the culture of instant gratification, which replaces planning, reflection, and observation with a dangerous \"all-or-nothing\" logic. From university classrooms where students gamble on exams without studying, to the surge in online sports betting and illusions of instant social media success, up to the impacts of blind data searches in scientific research, the essay discusses returning to critical thinking, attentive observation, and the scientific method to avoid chaos and comprehend the unknown.",
+          "url": "https://lesandrop.github.io/site/opinion/noisy-times-3-decline-of-the-will-to-know.html",
+          "guid": "https://lesandrop.github.io/site/opinion/noisy-times-3-decline-of-the-will-to-know.html",
+          "path": "./noisy-times-3-decline-of-the-will-to-know.html",
+          "pubDateRfc822": "Wed, 09 Sep 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "tempos-ruidosos-2",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": "tempos-ruidosos",
+      "seriesOrder": 2,
+      "tags": [
+        "ruido-digital",
+        "memoria",
+        "imediatismo",
+        "engajamento",
+        "academia"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-08-27",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Tempos Ruidosos 2: A Fragmentação da Vida",
+          "description": "Como a busca por experiências efêmeras e imediatas afeta nossa capacidade de compromisso, aprendizado e memória? O que nos constitui se dependermos apenas de registros externos para recordar o que vivemos? O texto aborda a crescente fragmentação da vida a partir do comportamento de voluntários transientes, a urgência por microcertificações na educação, o consumo de conteúdos superficiais nas redes digitais, o fim da monotonia contemplativa, a perda da memória individual e os reflexos dessa lógica de fragmentação no meio acadêmico.",
+          "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-2-fragmentacao-da-vida.html",
+          "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-2-fragmentacao-da-vida.html",
+          "path": "./tempos-ruidosos-2-fragmentacao-da-vida.html",
+          "pubDateRfc822": "Thu, 27 Aug 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Noisy Times 2: The Fragmentation of Life",
+          "description": "How does the pursuit of ephemeral, immediate experiences affect our capacity for commitment, learning, and memory? What defines us if we come to rely entirely on external records to recall what we have lived? The post addresses the growing fragmentation of life through the lens of transient volunteer behavior, the rush for micro-certifications in education, the consumption of superficial digital content, the demise of contemplative monotony, the loss of individual memory, and the impact of this fragmentation logic on academia.",
+          "url": "https://lesandrop.github.io/site/opinion/noisy-times-2-fragmentation-of-life.html",
+          "guid": "https://lesandrop.github.io/site/opinion/noisy-times-2-fragmentation-of-life.html",
+          "path": "./noisy-times-2-fragmentation-of-life.html",
+          "pubDateRfc822": "Thu, 27 Aug 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "tempos-ruidosos-1",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": "tempos-ruidosos",
+      "seriesOrder": 1,
+      "tags": [
+        "ruido-digital",
+        "algoritmos",
+        "rss",
+        "ia",
+        "pesquisa"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-08-07",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Tempos Ruidosos 1: O Barulho das Trends",
+          "description": "Como nascem as trends e como elas se relacionam com o mercado da atenção? A dinâmica dessas modas efêmeras pode corromper nossa percepção de importância sobre problemas complexos? O que surge com as novas tecnologias é sempre melhor do que o antigo? O texto aborda essas questões analisando o viés dos algoritmos de recomendação, o impacto da IA na padronização do conteúdo, as vantagens da busca ativa de informação (pull/RSS) e os prejuízos de aplicar essa lógica de conveniência à produção da pesquisa científica.",
+          "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-1-trends.html",
+          "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-1-trends.html",
+          "path": "./tempos-ruidosos-1-trends.html",
+          "pubDateRfc822": "Fri, 07 Aug 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Noisy Times 1: The Noise of Trends",
+          "description": "How do trends emerge, and how do they relate to the attention economy? Can the dynamics of fleeting fads corrupt our perception of what is truly important regarding complex problems? Is what emerges with new technologies always better than the old? The text addresses these questions by analyzing the bias of recommendation algorithms, the impact of AI on content standardization, the benefits of active information retrieval (pull/RSS), and the harms of applying this logic of convenience to scientific research production.",
+          "url": "https://lesandrop.github.io/site/opinion/noisy-times-1-trends.html",
+          "guid": "https://lesandrop.github.io/site/opinion/noisy-times-1-trends.html",
+          "path": "./noisy-times-1-trends.html",
+          "pubDateRfc822": "Fri, 07 Aug 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "github-classroom-retirement",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "github-classroom",
+        "educacao",
+        "ensino-de-programacao",
+        "ia"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-06-07",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Descontinuação do GitHub Classroom: a visão de um ex-GitHub Campus Advisor",
+          "description": "Análise sobre o anúncio de descontinuação do GitHub Classroom, impactos para educadores e reflexões sobre o futuro das ferramentas gratuitas no ecossistema GitHub. Lesandro Ponciano, ex-GitHub Campus Advisor, compartilha sua experiência com a ferramenta entre 2019 e 2023 e discute como as mudanças trazidas pela IA podem estar remodelando o ensino de programação.",
+          "url": "https://lesandrop.github.io/site/opinion/github-classroom-descontinuado.html",
+          "guid": "https://lesandrop.github.io/site/opinion/github-classroom-descontinuado.html",
+          "path": "./github-classroom-descontinuado.html",
+          "pubDateRfc822": "Sun, 07 Jun 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "GitHub Classroom retirement: a former GitHub Campus Advisor's perspective",
+          "description": "Analysis of the GitHub Classroom deprecation announcement, impacts on educators, and reflections on the future of free tools within the GitHub ecosystem. The author, a former GitHub Campus Advisor, shares his experience with the tool between 2019 and 2023 and discusses how AI-driven changes may be reshaping programming education.",
+          "url": "https://lesandrop.github.io/site/opinion/github-classroom-retired.html",
+          "guid": "https://lesandrop.github.io/site/opinion/github-classroom-retired.html",
+          "path": "./github-classroom-retired.html",
+          "pubDateRfc822": "Sun, 07 Jun 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "engagement-beyond-clicks-and-likes",
+      "type": "research",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "engajamento",
+        "ciencia-cidada",
+        "clima",
+        "credibilidade"
+      ],
+      "formats": [],
+      "featured": true,
+      "date": "2026-05-24",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Engajamento Humano com a Tecnologia Muito Além de Contar Visualizações, Cliques e Curtidas",
+          "description": "Uma visão de 15 anos de pesquisa sobre engajamento humano com sistemas mediados por tecnologia. Descubra por que o engajamento sustentado é a exceção, não a regra, e como cinco perfis comportamentais de voluntários persistem em projetos de ciência cidadã e campanhas de autoridades climáticas nas mídias sociais. O artigo aborda definições operacionais, distribuições de probabilidade, perfis de engajamento, padrões entre múltiplos projetos, avaliação de credibilidade e implicações para a teoria do engajamento.",
+          "url": "https://lesandrop.github.io/site/papers/engajamento-alem-de-visualizacoes-cliques-e-likes.html",
+          "guid": "https://lesandrop.github.io/site/papers/engajamento-alem-de-visualizacoes-cliques-e-likes.html",
+          "path": "../papers/engajamento-alem-de-visualizacoes-cliques-e-likes.html",
+          "pubDateRfc822": "Sun, 24 May 2026 10:00:00 GMT",
+          "rssCategory": "Atividade Científica"
+        },
+        "en": {
+          "title": "Human Engagement Through Technology Way Beyond Counting Views, Clicks and Likes",
+          "description": "Over the last 15 years, our research has systematically investigated how people engage with science through technology-mediated systems. This summary synthesises key findings on human engagement far beyond counting clicks and likes. It covers the operational definition of engagement, probability distributions that best describe engagement behaviour, five reproducible volunteer profiles, cross-project engagement patterns on multi-project platforms, the relationship between credibility assessment and engagement, and how citizens engage with climate authorities on social media. Sustained digital engagement is the exception, not the rule, read why.",
+          "url": "https://lesandrop.github.io/site/papers/engagement-beyond-clicks-and-likes.html",
+          "guid": "https://lesandrop.github.io/site/papers/engagement-beyond-clicks-and-likes.html",
+          "path": "../papers/engagement-beyond-clicks-and-likes.html",
+          "pubDateRfc822": "Sun, 24 May 2026 10:00:00 GMT",
+          "rssCategory": "Research Activities"
+        }
+      }
+    },
+    {
+      "id": "agente-ia-substitui-artigo",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ia",
+        "comunicacao-cientifica",
+        "artigo-cientifico",
+        "pensamento-critico"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-04-15",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/artigo-ia.jpg",
+        "width": 923,
+        "height": 523,
+        "alt": {
+          "pt": "Ilustração de artigo científico e inteligência artificial",
+          "en": "Illustration of scientific article and artificial intelligence"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "Comunicação Científica de IA para IA: O artigo científico tornou-se obsoleto?",
+          "description": "Se a IA pode escrever e também ler as pesquisas, o artigo científico ainda é necessário? Este texto explora o conceito de comunicação automatizada entre agentes e argumenta por que a remoção do texto humano do processo científico pode levar a uma \"escuridão\" cognitiva. Uma reflexão sobre o esforço de pensar, a clareza das ideias e por que não devemos confundir eficiência tecnológica com progresso intelectual.",
+          "url": "https://lesandrop.github.io/site/opinion/agente-de-ia-substitui-artigo.html",
+          "guid": "https://lesandrop.github.io/site/opinion/agente-de-ia-substitui-artigo.html",
+          "path": "./agente-de-ia-substitui-artigo.html",
+          "pubDateRfc822": "Wed, 15 Apr 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "dia-mudancas-climaticas-2026",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": "dia-mudancas-climaticas",
+      "seriesOrder": 3,
+      "tags": [
+        "clima",
+        "politica-publica",
+        "legislacao",
+        "educacao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-03-16",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/dia-mudancas-climaticas-2026.jpg",
+        "width": 923,
+        "height": 523,
+        "alt": {
+          "pt": "Dia Nacional de Conscientização sobre as Mudanças Climáticas 2026",
+          "en": "National Climate Change Awareness Day 2026"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "Dia Nacional de Conscientização sobre as Mudanças Climáticas 2026: Mitigação Global e Adaptação Local",
+          "description": "Na ocasião deste 16 de março de 2026, o Brasil observa mais um ciclo do Dia Nacional de Conscientização sobre as Mudanças Climáticas. Instituída há 15 anos pela legislação federal, a data exige que as escolas promovam debates e mobilizações sobre a proteção dos nossos ecossistemas. Entretanto, a data ainda luta para romper a barreira do formalismo e se tornar um instrumento de transformação real frente à inércia social e política.",
+          "url": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2026.html",
+          "guid": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2026.html",
+          "path": "./DiaNacionalConscientizacaoSobreMudancasClimaticas2026.html",
+          "pubDateRfc822": "Mon, 16 Mar 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "autodefesa-ruidos-do-mundo",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ruido-digital",
+        "ia",
+        "literatura",
+        "autonomia"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2026-02-15",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/dresden-Zwingergartenmit-Zwingerteich-2023.jpg",
+        "width": 923,
+        "height": 523,
+        "alt": {
+          "pt": "Jardim do Palácio Zwinger em Dresden",
+          "en": "Zwinger Palace garden in Dresden"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "Autodefesa dos Ruídos do Mundo",
+          "description": "O que significa proteger-se dos excessos externos para manter a liberdade criativa na ciência e na literatura? A partir das reflexões de Rilke, Nietzsche e Fernando Pessoa, este texto aborda a necessidade de autodefesa intelectual diante do ruído digital, das demandas institucionais e da interferência das inteligências artificiais no processo de pensamento autônomo.",
+          "url": "https://lesandrop.github.io/site/opinion/autodefesa-dos-ruidos-do-mundo.html",
+          "guid": "https://lesandrop.github.io/site/opinion/autodefesa-dos-ruidos-do-mundo.html",
+          "path": "./autodefesa-dos-ruidos-do-mundo.html",
+          "pubDateRfc822": "Sun, 15 Feb 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "Self-Defense Against the Noises of the World",
+          "description": "What does it mean to protect oneself from external excesses to preserve creative freedom in science and literature? Drawing on reflections by Rilke, Nietzsche, and Fernando Pessoa, this essay addresses the need for intellectual self-defense against digital noise, institutional demands, and the interference of artificial intelligence in the autonomous thinking process.",
+          "url": "https://lesandrop.github.io/site/opinion/self-defense-against-the-noises-of-the-world.html",
+          "guid": "https://lesandrop.github.io/site/opinion/self-defense-against-the-noises-of-the-world.html",
+          "path": "./self-defense-against-the-noises-of-the-world.html",
+          "pubDateRfc822": "Sun, 15 Feb 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "estudantes-engenharia-de-software",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "extensao-universitaria",
+        "engenharia-de-software",
+        "educacao",
+        "documentario"
+      ],
+      "formats": [
+        "video"
+      ],
+      "featured": false,
+      "date": "2025-12-07",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/pessoas-olhando-smartphone-subway.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": {
+          "pt": "Pessoas olhando para o smartphone no metrô",
+          "en": "People looking at smartphones on the subway"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "O que estudantes de Engenharia de Software aprendem e que todos deveriam saber?",
+          "description": "Este texto apresenta reflexões de estudantes de Engenharia de Software sobre problemas reais do cotidiano relacionados ao uso da tecnologia. Elas estão registradas em um vídeo-documentário produzido como atividade de extensão universitária: \"Problemas do Dia a Dia pelos Olhos de Estudantes de Engenharia de Software\". Ele desenvolve a ideia de que talvez seja hora de convidar todos a parar de apenas consumir tecnologia e começar a compreendê-la de verdade.",
+          "url": "https://lesandrop.github.io/site/opinion/aos-olhos-de-um-estudante-de-engenharia-de-software.html",
+          "guid": "https://lesandrop.github.io/site/opinion/aos-olhos-de-um-estudante-de-engenharia-de-software.html",
+          "path": "./aos-olhos-de-um-estudante-de-engenharia-de-software.html",
+          "pubDateRfc822": "Sun, 07 Dec 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "a-internet-esta-chata",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "internet",
+        "memoria-digital",
+        "extensao-universitaria",
+        "big-techs"
+      ],
+      "formats": [
+        "video"
+      ],
+      "featured": false,
+      "date": "2025-11-29",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/orkut-wireframe-lowfi-login.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": {
+          "pt": "Esboço wireframe da tela de login do Orkut",
+          "en": "Low-fidelity wireframe sketch of the Orkut login screen"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "Memórias digitais e presente conectado: a internet está chata?",
+          "description": "Reflexão sobre a evolução dos sistemas online, nostalgia de plataformas descontinuadas como MSN e Orkut, e debate sobre se a internet perdeu espontaneidade ao se tornar dominada por big techs e conteúdos artificiais. Relatos de uma prática extensionista em que estudantes gravaram um documentário sobre sistemas populares na internet que foram descontinuados.",
+          "url": "https://lesandrop.github.io/site/opinion/a-internet-esta-chata.html",
+          "guid": "https://lesandrop.github.io/site/opinion/a-internet-esta-chata.html",
+          "path": "./a-internet-esta-chata.html",
+          "pubDateRfc822": "Sat, 29 Nov 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "livro-ciencia-cidada-alan-irwin",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ciencia-cidada",
+        "resenha",
+        "alan-irwin",
+        "livros"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-11-14",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/pesquisa-muro-funed-bh.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": {
+          "pt": "Muro com registro sobre pesquisa científica na Funed em Belo Horizonte",
+          "en": "Wall about scientific research at Funed in Belo Horizonte"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "O Livro Ciência Cidadã, de Alan Irwin, 30 Anos Depois",
+          "description": "Quais discussões estiveram na origem da proposta do conceito de ciência cidadã? Reli o livro Ciência Cidadã, de Alan Irwin, três décadas após sua publicação. A obra discute a necessidade de promover uma ciência democrática que tenha relevância para a sociedade. Nesta resenha, apresento algumas reflexões sobre esse conceito, articulando o cenário atual com o contexto e a origem da obra.",
+          "url": "https://lesandrop.github.io/site/opinion/livro-ciencia-cidada-alan-irwin-30-anos-depois.html",
+          "guid": "https://lesandrop.github.io/site/opinion/livro-ciencia-cidada-alan-irwin-30-anos-depois.html",
+          "path": "./livro-ciencia-cidada-alan-irwin-30-anos-depois.html",
+          "pubDateRfc822": "Fri, 14 Nov 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "phd-10-years-after",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "doutorado",
+        "trajetoria",
+        "computacao-humana",
+        "engajamento"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-11-03",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/defesa-doutorado-lesandro-ponciano.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": {
+          "pt": "Defesa de doutorado de Lesandro Ponciano",
+          "en": "Lesandro Ponciano doctoral thesis oral defence"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "O doutorado 10 anos depois da defesa",
+          "description": "Neste mês completam 10 anos da defesa do meu trabalho de doutorado. Neste artigo, revisito minha tese sobre computação por humanos, refletindo sobre engajamento, credibilidade e os desdobramentos dez anos após a defesa. Muitos relatos e histórias apresentados aqui não estão presentes na tese.",
+          "url": "https://lesandrop.github.io/site/opinion/10-anos-do-doutorado.html",
+          "guid": "https://lesandrop.github.io/site/opinion/10-anos-do-doutorado.html",
+          "path": "./10-anos-do-doutorado.html",
+          "pubDateRfc822": "Mon, 03 Nov 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        },
+        "en": {
+          "title": "The PhD 10 years after the oral examination",
+          "description": "This month marks 10 years since the oral examination of my doctoral thesis. In this post, I revisit my thesis on human-centered computing, human computation, reflecting on engagement, credibility, and the developments ten years after the oral defence. What interesting activities occurred after the PhD thesis oral examination? What was the main challenge and the main satisfaction of the PhD research? What is the future of research in the areas investigated during the PhD? Many accounts and stories presented here are not present in the thesis.",
+          "url": "https://lesandrop.github.io/site/opinion/phd-10-years-after-the-defence.html",
+          "guid": "https://lesandrop.github.io/site/opinion/phd-10-years-after-the-defence.html",
+          "path": "./phd-10-years-after-the-defence.html",
+          "pubDateRfc822": "Mon, 03 Nov 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "nacionalismo-brasileiro",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "poesia",
+        "brasil",
+        "djalma-andrade",
+        "identidade"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-08-04",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O nacionalismo brasileiro é daqueles que ama, defende, questiona e confronta o Brasil",
+          "description": "Neste texto, reflito um pouco sobre o nacionalismo brasileiro — aquele que confronta o país com críticas e xingamentos, mas também o defende com paixão. A partir de minhas observações do país atualmente e da análise do poema “Brasil Atrapalhado” de Djalma Andrade, vejo como o amor à pátria está presente até nas reclamações mais duras.",
+          "url": "https://lesandrop.github.io/site/opinion/nacionalismo-brasileiro-ama-defende-questiona-e-confronta-o-Brasil.html",
+          "guid": "https://lesandrop.github.io/site/opinion/nacionalismo-brasileiro-ama-defende-questiona-e-confronta-o-Brasil.html",
+          "path": "./nacionalismo-brasileiro-ama-defende-questiona-e-confronta-o-Brasil.html",
+          "pubDateRfc822": "Mon, 04 Aug 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "livros-sintonia-mercador-veneza",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "livros",
+        "shakespeare",
+        "viola-davis",
+        "leitura"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-07-27",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Livros bons exigem sintonia: notas sobre “O Mercador de Veneza” e “Em Busca de Mim”",
+          "description": "Livros bons exigem muito do leitor. É preciso sintonia. Durante meu recesso, li dois livros que estavam há algum tempo esperando o momento. Comecei com \"O Mercador de Veneza\", inspirado pela interpretação que Lázaro Ramos fez das palavras de Shylock sobre nossa humanidade compartilhada. Depois, li \"Em Busca de Mim\", autobiografia da Viola Davis. Neste texto, compartilho algumas reflexões sobre essas obras...",
+          "url": "https://lesandrop.github.io/site/opinion/livros-sintonia-mercador-veneza-em-busca-de-mim.html",
+          "guid": "https://lesandrop.github.io/site/opinion/livros-sintonia-mercador-veneza-em-busca-de-mim.html",
+          "path": "./livros-sintonia-mercador-veneza-em-busca-de-mim.html",
+          "pubDateRfc822": "Sun, 27 Jul 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "ia-conquista-universo-digital",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ia",
+        "redes-sociais",
+        "conteudo-digital",
+        "satira"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-07-16",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "A conquista do universo digital pela Inteligência Artificial",
+          "description": "Em plataformas como YouTube e TikTok, conteúdos criados por Inteligência Artificial dominam sua timeline. Seja no entretenimento — como os vídeos das adolescentes góticas de Xique-Xique, Bahia — ou na sátira política “Hugo Nem Se Importa”, a inteligência artificial mostra-se ferramenta indispensável ao produzir som e imagem com realismo impressionante. Neste texto, reflito um pouco sobre o uso de inteligência artificial.",
+          "url": "https://lesandrop.github.io/site/opinion/ia-conquista-universo-digital.html",
+          "guid": "https://lesandrop.github.io/site/opinion/ia-conquista-universo-digital.html",
+          "path": "./ia-conquista-universo-digital.html",
+          "pubDateRfc822": "Wed, 16 Jul 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "how-citizens-engage-climate-authorities",
+      "type": "research",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "clima",
+        "redes-sociais",
+        "engajamento",
+        "npj-climate-action"
+      ],
+      "formats": [
+        "dataset",
+        "podcast",
+        "slides"
+      ],
+      "featured": true,
+      "date": "2025-05-12",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/thumbnails/rainy-day-bh-december-17-2025.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": {
+          "pt": "Dia chuvoso em Belo Horizonte em dezembro de 2025",
+          "en": "Rainy day in Belo Horizonte in December 2025"
+        }
+      },
+      "translations": {
+        "en": {
+          "title": "How Citizens Engage with Climate Authorities on Social Media",
+          "description": "This study published in npj Climate Action (Nature Portfolio) explores how citizens interact with climate authorities on social media in five Brazilian cities during extreme weather events. Key findings reveal that authorities rely on passive posting, citizen engagement is short-term and reactive, replies focus on corrections rather than climate change links, and limited two-way communication occurs. The page includes datasets, science outreach articles, a podcast, and conference presentation slides.",
+          "url": "https://lesandrop.github.io/site/papers/how-citizens-engage-with-the-social-media-presence-of-climate-authorities.html",
+          "guid": "https://lesandrop.github.io/site/papers/how-citizens-engage-with-the-social-media-presence-of-climate-authorities.html",
+          "path": "../papers/how-citizens-engage-with-the-social-media-presence-of-climate-authorities.html",
+          "pubDateRfc822": "Mon, 12 May 2025 10:00:00 GMT",
+          "rssCategory": "Research Article"
+        }
+      }
+    },
+    {
+      "id": "dia-mudancas-climaticas-2025",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": "dia-mudancas-climaticas",
+      "seriesOrder": 2,
+      "tags": [
+        "clima",
+        "politica-publica",
+        "legislacao",
+        "educacao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-03-15",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Dia Nacional de Conscientização sobre as Mudanças Climáticas 2025: Falta Conhecimento, Falta Interesse e Sobra Inércia",
+          "description": "O Dia Nacional de Conscientização sobre as Mudanças Climáticas foi decretado pela Lei Nº 12.533, de 2 de dezembro de 2011. Qual é o propósito de instituir esse dia, se ações concretas de conscientização continuam ausentes ano após ano? Fora cientistas e ambientalistas, quem sabe da existência do Dia Nacional de Conscientização sobre as Mudanças Climáticas?...",
+          "url": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2025.html",
+          "guid": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2025.html",
+          "path": "./DiaNacionalConscientizacaoSobreMudancasClimaticas2025.html",
+          "pubDateRfc822": "Sat, 15 Mar 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "autopreservacao-fernando-pessoa",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "poesia",
+        "fernando-pessoa",
+        "liberdade",
+        "autopreservacao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-03-05",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "A autopreservação no poema “Não! Só quero a liberdade!” de Fernando Pessoa",
+          "description": "Neste feriado de Carnaval, entre um vídeo e outro, encontrei na TV uma playlist de poemas de Fernando Pessoa. Ouvi 15 poemas. O poema “Não! Só quero a liberdade!” chamou a minha atenção. Ele é um grito de protesto. É como se o autor dissesse “me deixe em paz” ou “fique com suas coisas e me deixe com as minhas”. Ele chega ao nosso tempo quase que com afronta ou desprezo pelo estilo de vida atual.",
+          "url": "https://lesandrop.github.io/site/opinion/a-autopreservacao-no-poema-nao-so-quero-a-liberdade-de-fernando-pessoa.html",
+          "guid": "https://lesandrop.github.io/site/opinion/a-autopreservacao-no-poema-nao-so-quero-a-liberdade-de-fernando-pessoa.html",
+          "path": "./a-autopreservacao-no-poema-nao-so-quero-a-liberdade-de-fernando-pessoa.html",
+          "pubDateRfc822": "Wed, 05 Mar 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "defendendo-mundo-velho",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "sociedade",
+        "mudanca",
+        "reflexao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-02-09",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Estamos defendendo um mundo velho e fadado à morte?",
+          "description": "Há momentos em que insistimos em querer que as coisas sejam como eram ou como as conhecíamos. Será que estamos defendendo um mundo que está em decadência, que está morrendo? Estamos relutantes enquanto sentimos a vertigem e as dores do nascimento inevitável de um mundo novo e desconhecido? Pensemos um pouco sobre algumas situações atuais.",
+          "url": "https://lesandrop.github.io/site/opinion/defendendo-mundo-velho.html",
+          "guid": "https://lesandrop.github.io/site/opinion/defendendo-mundo-velho.html",
+          "path": "./defendendo-mundo-velho.html",
+          "pubDateRfc822": "Sun, 09 Feb 2025 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "de-onde-saiu-isso",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "bolhas",
+        "algoritmos",
+        "redes-sociais",
+        "informacao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-01-29",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "\"De onde saiu isso?\": Bolhas e Mundos Informacionais Online",
+          "description": "Já aconteceu de você se deparar com um vídeo publicado há anos, com milhões de visualizações, e ser algo totalmente desconhecido para você? E não é apenas que você não conhecia o vídeo, mas também você não sabia do conteúdo nele discutido? Ainda, já aconteceu de você tomar conhecimento de um influenciador que tem milhões de seguidores e você nunca ter ouvido falar dele? Não se trata de ser mal informado. A segmentação feita pelas plataformas coloca cada pessoa fechada em um mundo informacional.",
+          "url": "https://lesandrop.github.io/site/opinion/de-onde-saiu-isso.html",
+          "guid": "https://lesandrop.github.io/site/opinion/de-onde-saiu-isso.html",
+          "path": "./de-onde-saiu-isso.html",
+          "pubDateRfc822": "Wed, 29 Jan 2025 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "forca-persistencia-faz-sentido",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "filosofia",
+        "sentido",
+        "reflexao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-01-19",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "As bases, força e persistência daquilo que faz sentido",
+          "description": "Sabemos que buscamos constantemente encontrar sentido no que está à nossa volta. Mas como percebemos que algo faz sentido? Qual é a base sobre a qual se constrói o sentido? Em quais situações nos equivocamos ao atribuir sentido? Esta reflexão agrega noções da razão por que percebemos que algo faz sentido e de por que coisas que fazem sentido tendem a resistir ao teste do tempo...",
+          "url": "https://lesandrop.github.io/site/opinion/forca-persistencia-faz-sentido.html",
+          "guid": "https://lesandrop.github.io/site/opinion/forca-persistencia-faz-sentido.html",
+          "path": "./forca-persistencia-faz-sentido.html",
+          "pubDateRfc822": "Sun, 19 Jan 2025 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "modelo-elon-musk",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "big-techs",
+        "governanca",
+        "poder",
+        "redes-sociais"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2025-01-09",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O Risco de Propagação do Modelo Elon Musk",
+          "description": "A cultura das empresas de tecnologia está mudando profundamente. Os nerds visionários estão perdendo espaço, enquanto os empresários e estrategistas estão entrando em cena. Tais empresas sabem o poder que seus sistemas têm. Estão pressionando para saber até onde conseguem ditar a forma de funcionamento da sociedade, controlar as opiniões das pessoas e se colocar como um poder supranacional...",
+          "url": "https://lesandrop.github.io/site/opinion/modelo-elon-musk.html",
+          "guid": "https://lesandrop.github.io/site/opinion/modelo-elon-musk.html",
+          "path": "./modelo-elon-musk.html",
+          "pubDateRfc822": "Thu, 09 Jan 2025 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "resumo-educacao-ciencia-tecnologia-2024",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "retrospectiva",
+        "2024",
+        "ciencia",
+        "educacao",
+        "tecnologia"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-12-20",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Resumo dos principais tópicos em educação, ciência e tecnologia acompanhados ao longo de 2024",
+          "description": "A reflexão sobre o ano que termina não é saudosismo ou melancolismo, mas sim uma análise que permite distinguir o que deve ficar no passado e o que deve seguir como aprendizado. A reflexão leva ao aprendizado que é essencial para o futuro. Aqui coloco apenas algumas reflexões sobre tópicos que tenho escolhido acompanhar, que são importantes para mim....",
+          "url": "https://lesandrop.github.io/site/opinion/educacao-ciencia-tecnologia-2024.html",
+          "guid": "https://lesandrop.github.io/site/opinion/educacao-ciencia-tecnologia-2024.html",
+          "path": "./educacao-ciencia-tecnologia-2024.html",
+          "pubDateRfc822": "Fri, 20 Dec 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "leitura-era-videos-audiobooks-ia",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "leitura",
+        "livros",
+        "ia",
+        "audiobooks"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-12-14",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "A Relevância da Leitura na Era dos Vídeos, Audiobooks e Inteligência Artificial",
+          "description": "A discussão sobre ter ou não um hábito de leitura desperta algumas emoções, principalmente nas pessoas mais jovens, que atualmente se envolvem mais com imagens e vídeos do que com textos. É importante olhar com realismo a construção do hábito de leitura nos dias atuais. É válido tentar se valer de outras mídias. Em alguns casos, elas são realmente efetivas. No entanto, é perigoso apenas abandonar o hábito de leitura ou tratá-lo como algo obsoleto, desnecessário...",
+          "url": "https://lesandrop.github.io/site/opinion/leitura-na-era-dos-videos-audiobooks-e-ias.html",
+          "guid": "https://lesandrop.github.io/site/opinion/leitura-na-era-dos-videos-audiobooks-e-ias.html",
+          "path": "./leitura-na-era-dos-videos-audiobooks-e-ias.html",
+          "pubDateRfc822": "Sat, 14 Dec 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "mastodon-ainda-pouco-usado",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "mastodon",
+        "redes-descentralizadas",
+        "brasil",
+        "fediverso"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-12-09",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Por que redes sociais como Mastodon ainda não são amplamente usadas no Brasil?",
+          "description": "Este texto discute o funcionamento básico das redes sociais descentralizadas, como Mastodon, e analisa os argumentos sobre por que essas redes ainda não são amplamente usadas no Brasil. Em particular, analisa-se os argumentos de que as pessoas não querem migrar da rede que já usam, de que a interface do Mastodon é difícil de usar e de que há desafios técnicos, econômicos e de governança que são barreiras à ampla adoção...",
+          "url": "https://lesandrop.github.io/site/opinion/mastodon-ainda-pouco-usado.html",
+          "guid": "https://lesandrop.github.io/site/opinion/mastodon-ainda-pouco-usado.html",
+          "path": "./mastodon-ainda-pouco-usado.html",
+          "pubDateRfc822": "Mon, 09 Dec 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "dever-de-testemunhar",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "etica",
+        "memoria",
+        "reflexao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-11-29",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Na impossibilidade de agir contra malfeitos e atrocidades, pode-se testemunhar",
+          "description": "“Testemunhar”. Eis uma palavra intrigante. Testemunhar é declarar ter visto, declarar ter ouvido e declarar ter conhecido. Se não se pode agir ou se qualquer ação que se tenta se mostra inócua, ainda pode-se testemunhar. Pode-se registrar, dizer e declarar ter visto. Só se dispõe a testemunhar quem não é indiferente, quem se importa, quem, se pudesse, teria agido...",
+          "url": "https://lesandrop.github.io/site/opinion/dever-de-testemunhar.html",
+          "guid": "https://lesandrop.github.io/site/opinion/dever-de-testemunhar.html",
+          "path": "./dever-de-testemunhar.html",
+          "pubDateRfc822": "Fri, 29 Nov 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "masterclass-cepal-onu-liber",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ciencia-cidada",
+        "palestra",
+        "onu",
+        "cepal",
+        "liber"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-11-22",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Participação na Masterclass sobre Ciência Cidadã organizada pela CEPAL/ONU e LIBER",
+          "description": "Neste texto, discuto um pouco sobre a palestra que ministrei como parte de um conjunto de master class sobre Ciência Cidadã organizadas pela Comissão Econômica para a América Latina e o Caribe (CEPAL) das Organizações das Nações Unidas (ONU) e Association of European Research Libraries (LIBER). O foco da palestra foi discutir como o conhecimento é construído pelos participantes junto com os cientistas...",
+          "url": "https://lesandrop.github.io/site/opinion/ciencia-cidada-CEPAL-LIBER.html",
+          "guid": "https://lesandrop.github.io/site/opinion/ciencia-cidada-CEPAL-LIBER.html",
+          "path": "./ciencia-cidada-CEPAL-LIBER.html",
+          "pubDateRfc822": "Fri, 22 Nov 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "casos-questao-pesquisa-mestrado",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "pos-graduacao",
+        "mestrado",
+        "metodo-cientifico",
+        "pesquisa"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-11-10",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Alguns casos de definição de área e questão de pesquisa científica",
+          "description": "A internet oferece muitas dicas sobre como escolher um tema ou área de pesquisa científica. A validade dessas orientações depende do contexto, mas aqui foco no estudante de mestrado. Primeiro, apresento algumas reflexões inspiradas na experiência de pesquisadores como Donald Knuth e Arthur Ávila. Em seguida, relato meu próprio trabalho de mestrado, as escolhas que precisei fazer e os aprendizados que obtive nesse processo.",
+          "url": "https://lesandrop.github.io/site/opinion/casos-questao-pesquisa-mestrado.html",
+          "guid": "https://lesandrop.github.io/site/opinion/casos-questao-pesquisa-mestrado.html",
+          "path": "./casos-questao-pesquisa-mestrado.html",
+          "pubDateRfc822": "Sun, 10 Nov 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "sustentabilidade-psvs24",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "sustentabilidade",
+        "visualizacao",
+        "psvs24",
+        "evento"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-10-29",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Sustentabilidade sob diferentes olhares: Reflexões e Perspectivas do PSVS24",
+          "description": "Entre 21 e 25 de outubro de 2024, ocorreu em Recife o Pernambuco Seminar on Visualization and Sustainability (PSVS24). Participei a convite dos professores Luiz Augusto Morais e Nivan Roberto Ferreira Júnior, da UFPE. O evento possibilitou analisar a sustentabilidade sob múltiplos olhares, com mínima interseção entre os conteúdos. Cada palestrante trouxe uma visão única, resultando em um conjunto de perspectivas oriundas de diferentes realidades.",
+          "url": "https://lesandrop.github.io/site/opinion/sustentabilidade-psvs24.html",
+          "guid": "https://lesandrop.github.io/site/opinion/sustentabilidade-psvs24.html",
+          "path": "./sustentabilidade-psvs24.html",
+          "pubDateRfc822": "Tue, 29 Oct 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "analfabetismo-visualizacao-vermelho-azul",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "educacao",
+        "visualizacao",
+        "memoria",
+        "escola"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-10-23",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Sobre analfabetismo, visualização, correção com caneta vermelha, notas vermelhas e azuis",
+          "description": "No fim dos anos 80 e início dos 90, o boletim escolar aterrorizava crianças, simbolizando sucesso ou fracasso. Muitos pais eram analfabetos e não compreendiam notas ou conteúdos. A escola, porém, usava um recurso simples e eficaz: notas abaixo da média eram escritas em vermelho; acima, em azul. Essa visualização direta transmitia claramente o desempenho.",
+          "url": "https://lesandrop.github.io/site/opinion/analfabetismo-visualizacao-vermelho-azul.html",
+          "guid": "https://lesandrop.github.io/site/opinion/analfabetismo-visualizacao-vermelho-azul.html",
+          "path": "./analfabetismo-visualizacao-vermelho-azul.html",
+          "pubDateRfc822": "Wed, 23 Oct 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "ansiedade-normalizacao-belo-horizonte",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "clima",
+        "seca",
+        "belo-horizonte"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-09-29",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Ansiedade e normalização climática em meio à dificuldade de respirar em Belo Horizonte",
+          "description": "Este ano Belo Horizonte chegou a completar 155 dias de seca. A cidade ficou sem chuva entre os dias de 18 de abril de 2024 a 21 de setembro de 2024. Não se observava um período de estiagem tão longo há mais de meio século. O maior período de estiagem na cidade foi em 1961, com 198 dias sem chuva, segundo dados do Inmet. No bairro em que moro, a chuva de 21 de setembro, que interrompeu o longo período de estiagem, consistiu em apenas 5 minutos de chuvisco. Foi o que vi da minha janela. A percepção é que a seca permanece...",
+          "url": "https://lesandrop.github.io/site/opinion/ansiedade-normalizacao-belo-horizonte.html",
+          "guid": "https://lesandrop.github.io/site/opinion/ansiedade-normalizacao-belo-horizonte.html",
+          "path": "./ansiedade-normalizacao-belo-horizonte.html",
+          "pubDateRfc822": "Sun, 29 Sep 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "seu-tomas-vidas-secas",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "literatura-brasileira",
+        "graciliano-ramos",
+        "vidas-secas",
+        "personagens"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-07-19",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Qual é a mensagem de Seu Tomás da bolandeira em “Vidas Secas”?",
+          "description": "Gosto de personagens interessantes e hoje vejo Vidas Secas como uma preciosidade nesse aspecto. Sinhá Vitória, Fabiano, o Filho Mais Novo, o Filho Mais Velho, o Soldado Amarelo e Baleia são destacados, cada um tem um momento reservado na narrativa. É como se Graciliano Ramos dissesse “olha, veja esse personagem” e não apenas “veja essa ação na história”. Há um personagem apenas lembrado, mas com uma mensagem muito forte. Estou me referindo a seu Tomás da bolandeira...",
+          "url": "https://lesandrop.github.io/site/opinion/SeuTomasDaBolandeiraEmVidasSecas.html",
+          "guid": "https://lesandrop.github.io/site/opinion/SeuTomasDaBolandeiraEmVidasSecas.html",
+          "path": "./SeuTomasDaBolandeiraEmVidasSecas.html",
+          "pubDateRfc822": "Fri, 19 Jul 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "dia-mudancas-climaticas-2024",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": "dia-mudancas-climaticas",
+      "seriesOrder": 1,
+      "tags": [
+        "clima",
+        "politica-publica",
+        "legislacao",
+        "educacao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2024-03-16",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Nada a comemorar neste Dia Nacional de Conscientização sobre as Mudanças Climáticas de 2024",
+          "description": "O dia 16 de março é institucionalizado no Brasil como o Dia Nacional de Conscientização sobre as Mudanças Climáticas. Isso foi decretado pela Lei Nº 12.533 de 2 de dezembro de 2011. No seu artigo 2, a lei diz \"Nesse dia, as escolas promoverão atos, eventos, debates e mobilizações relacionados a medidas de proteção dos ecossistemas brasileiros\". O título da lei é muito pertinente \"Conscientização sobre as Mudanças Climáticas\". ...",
+          "url": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2024.html",
+          "guid": "https://lesandrop.github.io/site/opinion/DiaNacionalConscientizacaoSobreMudancasClimaticas2024.html",
+          "path": "./DiaNacionalConscientizacaoSobreMudancasClimaticas2024.html",
+          "pubDateRfc822": "Sat, 16 Mar 2024 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "autoridades-climaticas-redes-sociais",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "clima",
+        "belo-horizonte",
+        "redes-sociais",
+        "eventos-extremos"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-12-30",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Autoridades climáticas governamentais nas redes sociais: um estudo desencadeado por atividades nas redes sociais no dia mais chuvoso da história de uma cidade Brasileira",
+          "description": "No mês de janeiro de 2020, ocorreu uma grande chuva na cidade de Belo Horizonte, onde resido. Trata-se de uma cidade localizada no sudeste do Brasil e que tem mais de 2.5 milhões de habitantes. O evento climático de 2020, incluiu o que foi considerado o dia mais chuvoso da história da cidade de Belo Horizonte, que tem pouco mais de 100 anos. Durante o evento, as redes sociais (o Twitter, atual X, em particular) foram inundadas de imagens e vídeos de enchentes em várias partes da cidade...",
+          "url": "https://lesandrop.github.io/site/opinion/autoridadesClimaticasRedesSociais.html",
+          "guid": "https://lesandrop.github.io/site/opinion/autoridadesClimaticasRedesSociais.html",
+          "path": "./autoridadesClimaticasRedesSociais.html",
+          "pubDateRfc822": "Sat, 30 Dec 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "citizen-authority-communication",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "clima",
+        "artigo-cientifico",
+        "engajamento",
+        "npj-climate-action"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-12-12",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Como os cidadãos se engajam com a presença das autoridades climáticas nas redes sociais?",
+          "description": "Este texto apresenta uma análise do artigo científico \"How citizens engage with the social media presence of climate authorities: the case of five Brazilian cities.\" publicado na revista npj Climate Action.",
+          "url": "https://lesandrop.github.io/site/opinion/citizen-authority-communication.html",
+          "guid": "https://lesandrop.github.io/site/opinion/citizen-authority-communication.html",
+          "path": "./citizen-authority-communication.html",
+          "pubDateRfc822": "Tue, 12 Dec 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "humano-computacao-e-interacao",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "etica",
+        "ihc",
+        "filosofia",
+        "palestra"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-11-09",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Como a relação entre o ser humano e a computação tem evoluído ao longo do tempo e quais os riscos nessa evolução?",
+          "description": "Este texto foi elaborado como fala inicial no evento \"Diálogos Pertinentes: Filosofia, Ética e Tecnologia\" do IFTDJ/PUC Minas.",
+          "url": "https://lesandrop.github.io/site/opinion/humano-computacao-e-interacao.html",
+          "guid": "https://lesandrop.github.io/site/opinion/humano-computacao-e-interacao.html",
+          "path": "./humano-computacao-e-interacao.html",
+          "pubDateRfc822": "Thu, 09 Nov 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "rodion-raskolnikov-crime-e-castigo",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "literatura-russa",
+        "dostoievski",
+        "crime-e-castigo",
+        "personagens"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-09-12",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O que dizer de Rodion Românovitch Raskólnikov?",
+          "description": "Personagens marcantes são essenciais em bons livros. Há vários exemplos disso. Eduardo Marciano (de Encontro Marcado, Fernando Sabino), Holden Caulfield (de The Catcher in the Rye, J. D. Salinger), Bertoleza (de O Cortiço, Aluísio de Azevedo), e Al Mustafá (de The Prophet, Kahlil Gibran) são apenas alguns de personagens cujas identidades dão estrutura aos livros. Ao longo dos últimos meses, li “Crime e Castigo” de Fiódor Dostoiévski. É um clássico que eu ainda não havia me interessado em ler. Ele me apresentou mais um personagem marcante. Trata-se de Rodion Românovitch Raskólnikov...",
+          "url": "https://lesandrop.github.io/site/opinion/DizerDeRodionRomanovitchRaskolnikov.html",
+          "guid": "https://lesandrop.github.io/site/opinion/DizerDeRodionRomanovitchRaskolnikov.html",
+          "path": "./DizerDeRodionRomanovitchRaskolnikov.html",
+          "pubDateRfc822": "Tue, 12 Sep 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "ia-ciencia-cidada",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ia",
+        "ciencia-cidada",
+        "civis"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-08-15",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Emprego de Inteligência Artificial em Ciência Participativa e Cidadã",
+          "description": "Escrevi para a plataforma Civis o texto intitulado \"Reflexões sobre o Emprego de Inteligência Artificial em Ciência Participativa e Cidadã\". O texto aborda diversos tópicos sobre como projetos de ciência cidadã fazem uso de IA, em quais situações esse uso ocorre e quais os riscos que surgem com esse uso...",
+          "url": "https://lesandrop.github.io/site/opinion/ia-cienciacidada.html",
+          "guid": "https://lesandrop.github.io/site/opinion/ia-cienciacidada.html",
+          "path": "./ia-cienciacidada.html",
+          "pubDateRfc822": "Tue, 15 Aug 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "historia-mascarada-negro-brasileiro",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "abdias-nascimento",
+        "historia-do-brasil",
+        "racismo",
+        "livros"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-07-31",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Leitura da história mascarada do negro brasileiro segundo Abdias Nascimento",
+          "description": "O estudo de como as sociedades se organizam e evoluem é revelador. Um fator que me interessa há muito tempo na dinâmica de organização e evolução social é a experiência de racismo, discriminação e segregação. Terminei de ler, nos últimos dias, o livro “O Genocídio do Negro Brasileiro” do autor Abdias Nascimento (2016, 3 ed., Editora Perspectiva) - a primeira edição é de 1978...",
+          "url": "https://lesandrop.github.io/site/opinion/historiaMascaradaDoNegroBrasileiro.html",
+          "guid": "https://lesandrop.github.io/site/opinion/historiaMascaradaDoNegroBrasileiro.html",
+          "path": "./historiaMascaradaDoNegroBrasileiro.html",
+          "pubDateRfc822": "Mon, 31 Jul 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "ia-avaliacao-pesquisas-brasil",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ia",
+        "avaliacao-cientifica",
+        "brasil",
+        "pesquisa"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-07-05",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Inteligência artificial, avaliação de pesquisas e pesquisadores e panorama de pesquisas no Brasil",
+          "description": "Atualmente, a prática científica envolve diversas organizações, incluindo universidades, centros de pesquisa, editoras e agências de avaliação. Recentemente, estudei três documentos importantes sobre o cenário atual de pesquisa científica tendo em conta essas organizações. Tratam-se do livro publicado pela...",
+          "url": "https://lesandrop.github.io/site/opinion/ia-cienciapesquisasnoBrasil.html",
+          "guid": "https://lesandrop.github.io/site/opinion/ia-cienciapesquisasnoBrasil.html",
+          "path": "./ia-cienciapesquisasnoBrasil.html",
+          "pubDateRfc822": "Wed, 05 Jul 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "seres-humanos-mudancas-climaticas",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "clima",
+        "belo-horizonte",
+        "eventos-extremos"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-06-17",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Seres Humanos vivendo as Mudanças Climáticas",
+          "description": "O tópico das mudanças climáticas requer atenção de todos nós. Meu interesse nesse tópico aumentou em 2020 com o evento climático na cidade de Belo Horizonte, estado de Minas Gerais. Em Janeiro de 2020, observamos grandes chuvas e alagamentos em Belo Horizonte. Nessa ocasião, o alagamento foi ...",
+          "url": "https://lesandrop.github.io/site/opinion/serhumanoeclima.html",
+          "guid": "https://lesandrop.github.io/site/opinion/serhumanoeclima.html",
+          "path": "./serhumanoeclima.html",
+          "pubDateRfc822": "Sat, 17 Jun 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "seara-vermelha-jorge-amado",
+      "type": "essay",
+      "category": "literatura-cultura",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "literatura-brasileira",
+        "jorge-amado",
+        "livros",
+        "politica"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-05-27",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Sobre o livro “Seara Vermelha” e questões sociais e políticas",
+          "description": "O livro Seara Vermelha publicado por Jorge Amado, em 1946, estava na minha lista de leitura há muitos anos. Passei muitas horas em aeroportos entre fevereiro e abril e aproveitei a oportunidade para lê-lo. A história narrada no livro se passa por volta dos anos de 1930 e mostra luta dos sertanejos do Nordeste do Brasil, sua situação de trabalho semi-feudal, fome e retirada para a cidade de São Paulo, localizada no sudeste do país e conhecida como rica e próspera. Neste texto, eu não pretendo fazer uma resenha do livro. Busco apenas destacar algumas percepções pessoais. ...",
+          "url": "https://lesandrop.github.io/site/opinion/searavermelhapolitica.html",
+          "guid": "https://lesandrop.github.io/site/opinion/searavermelhapolitica.html",
+          "path": "./searavermelhapolitica.html",
+          "pubDateRfc822": "Sat, 27 May 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "usando-mastodon",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "mastodon",
+        "redes-descentralizadas",
+        "design",
+        "fediverso"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-05-04",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Mastodon: boas práticas de design e administração em comunidades online descentralizadas",
+          "description": "Mastodon traz de volta uma série de recursos de design e de comunidades descentralizadas que eram comuns na internet...",
+          "url": "https://lesandrop.github.io/site/opinion/usandomastodon.html",
+          "guid": "https://lesandrop.github.io/site/opinion/usandomastodon.html",
+          "path": "./usandomastodon.html",
+          "pubDateRfc822": "Thu, 04 May 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "twitter-e-a-contradicao",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "twitter",
+        "redes-sociais",
+        "bem-comum",
+        "etica"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2023-02-04",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Atualmente ser usuário do Twitter e ter o bem comum como um valor é viver uma grande contradição",
+          "description": "Neste texto explico um pouco da minha experiência com o Twitter ao longo de mais de uma década e de por que optei por deixar a plataforma.",
+          "url": "https://lesandrop.github.io/site/opinion/twittereacontradicao.html",
+          "guid": "https://lesandrop.github.io/site/opinion/twittereacontradicao.html",
+          "path": "./twittereacontradicao.html",
+          "pubDateRfc822": "Sat, 04 Feb 2023 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "primeiro-laboratorio-de-pesquisa",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "trajetoria",
+        "oficinas-pedagogicas",
+        "vida-academica"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2020-06-25",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O primeiro “laboratório de pesquisa” em que atuei",
+          "description": "Sobre influência, oficinas pedagógicas e vida acadêmica.",
+          "url": "https://lesandrop.github.io/site/opinion/blog/2020-06-25_O-primeiro-laboratorio-de-pesquisa-em-que-atuei.html",
+          "guid": "https://lesandrop.github.io/site/opinion/blog/2020-06-25_O-primeiro-laboratorio-de-pesquisa-em-que-atuei.html",
+          "path": "./blog/2020-06-25_O-primeiro-laboratorio-de-pesquisa-em-que-atuei.html",
+          "pubDateRfc822": "Thu, 25 Jun 2020 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "incrementos-ano-novo-sprints",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ano-novo",
+        "memoria",
+        "reflexao"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2019-12-23",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Incrementos: sobre Ano Novo, infância e sprints",
+          "description": "Um pouco sobre como eu via a mudança de ano quando era criança e como vejo hoje.",
+          "url": "https://lesandrop.github.io/site/opinion/blog/2019-12-23_Incrementos--sobre-Ano-Novo--infancia-e-sprints.html",
+          "guid": "https://lesandrop.github.io/site/opinion/blog/2019-12-23_Incrementos--sobre-Ano-Novo--infancia-e-sprints.html",
+          "path": "./blog/2019-12-23_Incrementos--sobre-Ano-Novo--infancia-e-sprints.html",
+          "pubDateRfc822": "Mon, 23 Dec 2019 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "protejo-e-resisto-2018",
+      "type": "essay",
+      "category": "acontecimentos-eventos",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "eleicoes",
+        "brasil",
+        "politica",
+        "2018"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2018-10-28",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "O que eu protejo e contra o que eu resisto durante a tempestade que se anuncia",
+          "description": "Como vejo o cenário político ameaçador que se iniciará em 2019 a partir dos resultados das eleições.",
+          "url": "https://lesandrop.github.io/site/opinion/blog/2018-10-28_O-que-eu-protejo-e-contra-o-que-eu-resisto.html",
+          "guid": "https://lesandrop.github.io/site/opinion/blog/2018-10-28_O-que-eu-protejo-e-contra-o-que-eu-resisto.html",
+          "path": "./blog/2018-10-28_O-que-eu-protejo-e-contra-o-que-eu-resisto.html",
+          "pubDateRfc822": "Sun, 28 Oct 2018 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "ascensao-ciencia-cidada",
+      "type": "essay",
+      "category": "ciencia-educacao",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "ciencia-cidada",
+        "participacao",
+        "pesquisa"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2017-01-11",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "A Ascensão da Ciência Cidadã",
+          "description": "Reflexões sobre experiências, princípios e críticas à ciência cidadã.",
+          "url": "https://lesandrop.github.io/site/opinion/blog/2017-01-11_A-Ascensao-da-Ciencia-Cidada.html",
+          "guid": "https://lesandrop.github.io/site/opinion/blog/2017-01-11_A-Ascensao-da-Ciencia-Cidada.html",
+          "path": "./blog/2017-01-11_A-Ascensao-da-Ciencia-Cidada.html",
+          "pubDateRfc822": "Wed, 11 Jan 2017 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
+    {
+      "id": "aaron-swartz-tecnologia",
+      "type": "essay",
+      "category": "tecnologia-sociedade",
+      "series": null,
+      "seriesOrder": null,
+      "tags": [
+        "aaron-swartz",
+        "acesso-aberto",
+        "etica",
+        "internet"
+      ],
+      "formats": [],
+      "featured": false,
+      "date": "2016-07-03",
+      "timeGmt": "00:00:00",
+      "author": "Lesandro Ponciano",
+      "image": null,
+      "translations": {
+        "pt": {
+          "title": "Aaron Swartz e o uso da tecnologia para melhorar o mundo e não para torná-lo um lugar pior",
+          "description": "Minhas percepções sobre a história de Aaron Swartz.",
+          "url": "https://lesandrop.github.io/site/opinion/blog/2016-07-03_Aaron-Swartz-e-o-uso-da-tecnologia-para-melhorar-o-mundo-e-n-o-para-torn--lo-um-lugar-pior.html",
+          "guid": "https://lesandrop.github.io/site/opinion/blog/2016-07-03_Aaron-Swartz-e-o-uso-da-tecnologia-para-melhorar-o-mundo-e-n-o-para-torn--lo-um-lugar-pior.html",
+          "path": "./blog/2016-07-03_Aaron-Swartz-e-o-uso-da-tecnologia-para-melhorar-o-mundo-e-n-o-para-torn--lo-um-lugar-pior.html",
+          "pubDateRfc822": "Sun, 03 Jul 2016 00:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    }
+  ]
+}
