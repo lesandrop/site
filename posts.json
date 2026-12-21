@@ -129,14 +129,14 @@
       "status": "ongoing",
       "period": "2024–2026",
       "title": {
-        "pt": "Dia Nacional de Conscientização sobre as Mudanças Climáticas",
-        "en": "National Climate Change Awareness Day"
+        "pt": "Conscientização sobre as Mudanças Climáticas",
+        "en": "Climate Change Awareness"
       },
       "description": {
-        "pt": "Acompanhamento anual do 16 de março no Brasil, entre legislação, educação ambiental e inércia política.",
-        "en": "Annual reflections on March 16 in Brazil, examining legislation, environmental education, and political inertia."
+        "pt": "Reflexões e informações relevantes à conscientização sobre as mudanças climática e ao avanço das ações climáticas.",
+        "en": "Reflections and information relevant to raising awareness about climate change and advancing climate action."
       },
-      "category": "acontecimentos-eventos"
+      "category": "ciencia-educacao"
     }
   ],
   "formats": {
