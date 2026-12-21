@@ -123,7 +123,7 @@
       "category": "ciencia-educacao"
     },
     {
-      "id": "dia-mudancas-climaticas",
+      "id": "mudancas-climaticas",
       "order": 2,
       "totalPlanned": null,
       "status": "ongoing",
@@ -222,7 +222,7 @@
     {
       "id": "tempos-ruidosos-5",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": "tempos-ruidosos",
       "seriesOrder": 5,
       "tags": [
@@ -261,7 +261,7 @@
     {
       "id": "tempos-ruidosos-4",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": "tempos-ruidosos",
       "seriesOrder": 4,
       "tags": [
@@ -301,7 +301,7 @@
     {
       "id": "tempos-ruidosos-3",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": "tempos-ruidosos",
       "seriesOrder": 3,
       "tags": [
@@ -341,7 +341,7 @@
     {
       "id": "tempos-ruidosos-2",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": "tempos-ruidosos",
       "seriesOrder": 2,
       "tags": [
@@ -381,7 +381,7 @@
     {
       "id": "tempos-ruidosos-1",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": "tempos-ruidosos",
       "seriesOrder": 1,
       "tags": [
@@ -538,7 +538,7 @@
       "id": "dia-mudancas-climaticas-2026",
       "type": "essay",
       "category": "acontecimentos-eventos",
-      "series": "dia-mudancas-climaticas",
+      "series": "mudancas-climaticas",
       "seriesOrder": 3,
       "tags": [
         "clima",
@@ -575,7 +575,7 @@
     {
       "id": "autodefesa-ruidos-do-mundo",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -847,7 +847,7 @@
     {
       "id": "ia-conquista-universo-digital",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "literatura-cultura",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -920,7 +920,7 @@
       "id": "dia-mudancas-climaticas-2025",
       "type": "essay",
       "category": "acontecimentos-eventos",
-      "series": "dia-mudancas-climaticas",
+      "series": "mudancas-climaticas",
       "seriesOrder": 2,
       "tags": [
         "clima",
@@ -1217,7 +1217,7 @@
     {
       "id": "masterclass-cepal-onu-liber",
       "type": "essay",
-      "category": "acontecimentos-eventos",
+      "category": "ciencia-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1339,7 +1339,7 @@
       "id": "ansiedade-normalizacao-belo-horizonte",
       "type": "essay",
       "category": "acontecimentos-eventos",
-      "series": null,
+      "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
         "clima",
@@ -1398,7 +1398,7 @@
       "id": "dia-mudancas-climaticas-2024",
       "type": "essay",
       "category": "acontecimentos-eventos",
-      "series": "dia-mudancas-climaticas",
+      "series": "mudancas-climaticas",
       "seriesOrder": 1,
       "tags": [
         "clima",
@@ -1427,8 +1427,8 @@
     {
       "id": "autoridades-climaticas-redes-sociais",
       "type": "essay",
-      "category": "acontecimentos-eventos",
-      "series": null,
+      "category": "ciencia-educacao",
+      "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
         "clima",
@@ -1458,7 +1458,7 @@
       "id": "citizen-authority-communication",
       "type": "essay",
       "category": "ciencia-educacao",
-      "series": null,
+      "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
         "clima",
@@ -1637,7 +1637,7 @@
       "id": "seres-humanos-mudancas-climaticas",
       "type": "essay",
       "category": "acontecimentos-eventos",
-      "series": null,
+      "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
         "clima",
