@@ -84,14 +84,15 @@
 
   <p>Quando um alerta da Defesa Civil chega ao celular, à televisão ou às redes sociais, a atenção natural se volta para o perigo imediato: proteger pessoas, acompanhar a evolução do evento e seguir as orientações de segurança. Passada a emergência, porém, é importante saber se aquele volume de alertas foi atípico, quais estados e municípios vêm sendo mais acionados, que tipos de perigo predominam em determinado período ou quais notificações foram efetivamente emitidas para uma cidade específica. É para responder a esse tipo de pergunta que existe o <a href="https://pulso-alertas.lsd.ufcg.edu.br/pulso.html"><strong>Pulso do Sistema de Alertas</strong></a>.</p>
 
-  <p>O Pulso do Sistema de Alertas tem foco analítico e retrospectivo sobre a operação de sistemas públicos de alerta de desastres. O foco principal das ferramentas é analisar as notificações enviadas às pessoas, considerando o volume de alertas, o tipo e a severidade dos perigos, além da ordem em que eles foram emitidos. Isso apoia diferentes diferentes perfis de uso como pesquisadores de clima e desastres, comunicadores de risco ao público, jornalistas, gestores locais e cidadãos curioso sobre como o seu município ou estado se compara com outros em termos desse tipo de notificação. </p>
+  <p>O <a href="https://pulso-alertas.lsd.ufcg.edu.br/pulso.html"><strong>Pulso do Sistema de Alertas</strong></a> tem foco analítico e retrospectivo sobre a operação de sistemas públicos de alerta de desastres. O foco principal dessa ferramenta é analisar as notificações enviadas às pessoas, considerando o volume de alertas, o tipo e a severidade dos perigos, além da ordem em que eles foram emitidos. Isso apoia diferentes diferentes perfis de uso como pesquisadores de clima e desastres, comunicadores de risco ao público, jornalistas, gestores locais e cidadãos curioso sobre como o seu município ou estado se compara com outros em termos desse tipo de notificação. </p>
     
   <h2>Do panorama nacional ao alerta em cada município</h2>
     
-  <p>A estrutura do Pulso do Sistema de Alertas Brasileiro, parte nacional da ferramenta, não busca o minimalismo extremo. Em vez de esconder números para reduzir a tela, ela organiza uma grande quantidade de informação seguindo uma progressão do geral para o específico (<em>top-down</em>). Quem apenas rola a página já consegue compreender o quadro geral do período analisado; quem interage com os gráficos, ordena colunas e utiliza os campos de busca descobre detalhes raramente reunidos em um único endereço público.</p>
+  <p>A parte nacional da ferramenta, que é o painel principal, é chamado Pulso do Sistema de Alertas Brasileiro. Ele sempre mostra os dados do período corrente que é encerrados às 23h59 do dia anterior e é atualizado diariamente uma janela deslizante de 30 dias. Ou seja, o painel principal da ferramenta sempre mostra o pulso observado do sistema de alertas no país nos últimos 30 dias. </p>
+      
+ <p>Esse painel organiza uma grande quantidade de informação seguindo uma progressão do geral para o específico (<em>top-down</em>). Quem apenas rola a página já consegue compreender o quadro geral do período analisado. Mas, quem interage com os gráficos, ordena colunas e utiliza os campos de busca descobre detalhes raramente reunidos em um único endereço público. As seções do painel principal seguem exatamente essa descida de escala:</p>
 
-  <p>As seções da página principal seguem exatamente essa descida de escala:</p>
-
+    
   <ul>
     <li><strong>Resumo do Período Corrente:</strong> apresenta uma síntese estatística geral do país para a janela dos últimos 30 dias completos, situando o leitor antes do aprofundamento nas seções seguintes.</li>
     <li><strong>1. Distribuição de Alertas ao Longo do Tempo:</strong> traz a linha do tempo com o número de alertas emitidos no Brasil a cada dia no período corrente, comparando-o aos mesmos dias de anos anteriores. Cada ano é representado por uma linha distinta, e clicar sobre um ano na legenda permite exibi-lo ou ocultá-lo no gráfico.</li>
@@ -103,13 +104,37 @@
 
   <!-- FIGURA 1: Substitua o src pelo arquivo do print da Seção 3 com um tipo de evento clicado (exibindo a matriz e o gráfico aberto por UF), ajuste width/height se desejar e preencha a data na legenda. -->
   <figure>
-    <img src="../img/pulso-alertas-secao3-perigos.png" alt="Seção 3 do Pulso do Sistema de Alertas Brasileiro exibindo a matriz de perigos por severidade e o gráfico de ocorrências por estado (UF) aberto após clicar sobre um tipo de perigo." style="max-width:100%; height:auto;">
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Resumo-Do-Periodo-dez2026.png" alt="Seção 3 do Pulso do Sistema de Alertas Brasileiro exibindo a matriz de perigos por severidade e o gráfico de ocorrências por estado (UF) aberto após clicar sobre um tipo de perigo." style="max-width:100%; height:auto;">
     <figcaption>Na Seção 3 do Pulso do Sistema de Alertas Brasileiro, clicar sobre o nome de um tipo de perigo revela o detalhamento das ocorrências por estado (UF) no período corrente. Captura realizada em [DD/MM/AAAA].</figcaption>
   </figure>
 
   <!-- FIGURA 2: Substitua o src pelo arquivo do print da Seção 5 com o filtro de evento ativo (ex.: "onda de calor") e um município expandido mostrando CAP, data/hora, duração, evento e severidade, e preencha a data na legenda. -->
   <figure>
-    <img src="../img/pulso-alertas-secao5-municipios.png" alt="Seção 5 do Pulso do Sistema de Alertas Brasileiro com filtro por tipo de evento aplicado e a lista cronológica de alertas de um município expandida, exibindo identificador CAP, data e hora de emissão, duração, evento e severidade." style="max-width:100%; height:auto;">
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Distribuicao-Tempo-dez2026.png" alt="Seção 5 do Pulso do Sistema de Alertas Brasileiro com filtro por tipo de evento aplicado e a lista cronológica de alertas de um município expandida, exibindo identificador CAP, data e hora de emissão, duração, evento e severidade." style="max-width:100%; height:auto;">
+    <figcaption>Na Seção 5, a combinação de busca por município/UF e filtro por tipo de evento recalcula as contagens por severidade e permite inspecionar cada alerta individualmente. Captura realizada em [DD/MM/AAAA].</figcaption>
+  </figure>
+    
+    <!-- FIGURA 1: Substitua o src pelo arquivo do print da Seção 3 com um tipo de evento clicado (exibindo a matriz e o gráfico aberto por UF), ajuste width/height se desejar e preencha a data na legenda. -->
+  <figure>
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Distribuicao-Geografica-dez2026.ong" alt="Seção 3 do Pulso do Sistema de Alertas Brasileiro exibindo a matriz de perigos por severidade e o gráfico de ocorrências por estado (UF) aberto após clicar sobre um tipo de perigo." style="max-width:100%; height:auto;">
+    <figcaption>Na Seção 3 do Pulso do Sistema de Alertas Brasileiro, clicar sobre o nome de um tipo de perigo revela o detalhamento das ocorrências por estado (UF) no período corrente. Captura realizada em [DD/MM/AAAA].</figcaption>
+  </figure>
+
+  <!-- FIGURA 2: Substitua o src pelo arquivo do print da Seção 5 com o filtro de evento ativo (ex.: "onda de calor") e um município expandido mostrando CAP, data/hora, duração, evento e severidade, e preencha a data na legenda. -->
+  <figure>
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Perigos-dez2026.png" alt="Seção 5 do Pulso do Sistema de Alertas Brasileiro com filtro por tipo de evento aplicado e a lista cronológica de alertas de um município expandida, exibindo identificador CAP, data e hora de emissão, duração, evento e severidade." style="max-width:100%; height:auto;">
+    <figcaption>Na Seção 5, a combinação de busca por município/UF e filtro por tipo de evento recalcula as contagens por severidade e permite inspecionar cada alerta individualmente. Captura realizada em [DD/MM/AAAA].</figcaption>
+  </figure>
+    
+      <!-- FIGURA 1: Substitua o src pelo arquivo do print da Seção 3 com um tipo de evento clicado (exibindo a matriz e o gráfico aberto por UF), ajuste width/height se desejar e preencha a data na legenda. -->
+  <figure>
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Incidencia-dez2026.png" alt="Seção 3 do Pulso do Sistema de Alertas Brasileiro exibindo a matriz de perigos por severidade e o gráfico de ocorrências por estado (UF) aberto após clicar sobre um tipo de perigo." style="max-width:100%; height:auto;">
+    <figcaption>Na Seção 3 do Pulso do Sistema de Alertas Brasileiro, clicar sobre o nome de um tipo de perigo revela o detalhamento das ocorrências por estado (UF) no período corrente. Captura realizada em [DD/MM/AAAA].</figcaption>
+  </figure>
+
+  <!-- FIGURA 2: Substitua o src pelo arquivo do print da Seção 5 com o filtro de evento ativo (ex.: "onda de calor") e um município expandido mostrando CAP, data/hora, duração, evento e severidade, e preencha a data na legenda. -->
+  <figure>
+    <img src="../img/Pulso-do-Sistema-de-Alertas-Brasileiro-Severidade-dez2026.png" alt="Seção 5 do Pulso do Sistema de Alertas Brasileiro com filtro por tipo de evento aplicado e a lista cronológica de alertas de um município expandida, exibindo identificador CAP, data e hora de emissão, duração, evento e severidade." style="max-width:100%; height:auto;">
     <figcaption>Na Seção 5, a combinação de busca por município/UF e filtro por tipo de evento recalcula as contagens por severidade e permite inspecionar cada alerta individualmente. Captura realizada em [DD/MM/AAAA].</figcaption>
   </figure>
 
