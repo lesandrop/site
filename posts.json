@@ -109,7 +109,7 @@
     {
       "id": "dez-doutorado",
       "order": 1,
-      "totalPlanned": 2,
+      "totalPlanned": 3,
       "status": "completed",
       "period": "2025-2026",
       "title": {
@@ -127,7 +127,7 @@
       "order": 2,
       "totalPlanned": null,
       "status": "ongoing",
-      "period": "2024–2026",
+      "period": "2022–2026",
       "title": {
         "pt": "Conscientização sobre as Mudanças Climáticas",
         "en": "Climate Change Awareness"
