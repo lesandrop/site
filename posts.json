@@ -91,27 +91,11 @@
   ],
   "series": [
     {
-      "id": "tempos-ruidosos",
-      "order": 3,
-      "totalPlanned": 5,
-      "status": "completed",
-      "period": "2026",
-      "title": {
-        "pt": "Tempos Ruidosos",
-        "en": "Noisy Times"
-      },
-      "description": {
-        "pt": "Série em 5 ensaios sobre trends, fragmentação da vida, declínio do querer saber, ilusão de competência e futuros hipotéticos.",
-        "en": "A 5-part essay series on fleeting trends, the fragmentation of life, the decline of the will to know, seductive illusions, and hypothetical futures."
-      },
-      "category": "tecnologia-sociedade"
-    },
-    {
       "id": "dez-doutorado",
       "order": 1,
       "totalPlanned": 3,
       "status": "completed",
-      "period": "2025-2026",
+      "period": "2025–2026",
       "title": {
         "pt": "Dez anos da defesa do doutorado",
         "en": "Ten years since the PhD thesis defense"
@@ -127,16 +111,32 @@
       "order": 2,
       "totalPlanned": null,
       "status": "ongoing",
-      "period": "2022–2026",
+      "period": "2023–2026",
       "title": {
         "pt": "Conscientização sobre as Mudanças Climáticas",
         "en": "Climate Change Awareness"
       },
       "description": {
-        "pt": "Reflexões e informações relevantes à conscientização sobre as mudanças climática e ao avanço das ações climáticas.",
+        "pt": "Reflexões e informações relevantes à conscientização sobre as mudanças climáticas e ao avanço das ações climáticas.",
         "en": "Reflections and information relevant to raising awareness about climate change and advancing climate action."
       },
       "category": "ciencia-educacao"
+    },
+    {
+      "id": "tempos-ruidosos",
+      "order": 3,
+      "totalPlanned": 5,
+      "status": "completed",
+      "period": "2026",
+      "title": {
+        "pt": "Tempos Ruidosos",
+        "en": "Noisy Times"
+      },
+      "description": {
+        "pt": "Série em 5 ensaios sobre trends, fragmentação da vida, declínio do querer saber, ilusão de competência e futuros hipotéticos.",
+        "en": "A 5-part essay series on fleeting trends, the fragmentation of life, the decline of the will to know, seductive illusions, and hypothetical futures."
+      },
+      "category": "tecnologia-sociedade"
     }
   ],
   "formats": {
@@ -320,7 +320,7 @@
       "translations": {
         "pt": {
           "title": "Tempos Ruidosos 3: O Declínio do Querer Saber",
-          "description": "O que se observa em uma sociedade quando as pessoas começam a tratar suas decisões e seu futuro como uma aposta ou um jogo de tentativa e erro? O texto aborda o declínio do \"querer saber\" e o crescimento da cultura do imediatismo, que substitui o planejamento, a reflexão e a observação pela lógica perigosa do \"tudo ou nada\". Desde as salas de aula onde alunos tentam a sorte nas avaliações sem estudar, passando pela febre dos jogos de aposta (bets) e ilusões de sucesso instantâneo nas redes, até os impactos da busca cega por dados na pesquisa científica, o ensaio discute à retomada do pensamento crítico, da observação atenta e do método científico para evitar o caos e compreender o desconhecido.",
+          "description": "O que se observa em uma sociedade quando as pessoas começam a tratar suas decisões e seu futuro como uma aposta ou um jogo de tentativa e erro? O texto aborda o declínio do \"querer saber\" e o crescimento da cultura do imediatismo, que substitui o planejamento, a reflexão e a observação pela lógica perigosa do \"tudo ou nada\". Desde as salas de aula onde alunos tentam a sorte nas avaliações sem estudar, passando pela febre dos jogos de aposta (bets) e ilusões de sucesso instantâneo nas redes, até os impactos da busca cega por dados na pesquisa científica, o ensaio discute a retomada do pensamento crítico, da observação atenta e do método científico para evitar o caos e compreender o desconhecido.",
           "url": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-3-declinio-querer-saber.html",
           "guid": "https://lesandrop.github.io/site/opinion/tempos-ruidosos-3-declinio-querer-saber.html",
           "path": "./tempos-ruidosos-3-declinio-querer-saber.html",
