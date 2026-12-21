@@ -1,8 +1,8 @@
 /* ==========================================================================
    Blog Academizando — Script de listagem, séries, filtros e busca (PT / EN)
-   Caminho esperado no repositório: /site/opinion/blog.js
+   Caminho esperado no repositório: /site/js/blog.js
    Zero dependências externas (Vanilla JS).
-   Consome opinion/posts.json com datas ISO (sem bug de fuso horário UTC-3).
+   Consome /site/posts.json (via data-json) com datas ISO e ordem temporal nas séries.
    ========================================================================== */
 
 (function () {
@@ -20,7 +20,10 @@
       allCategories: "Todas",
       seriesHeading: "Séries e acompanhamentos",
       seriesBadge: "Série",
-      seriesPartLabel: (order, count) => (count ? `Parte ${order} de ${count}` : `Parte ${order}`),
+      seriesPartLabel: (order, count) => {
+        if (order == null) return "";
+        return count ? `Parte ${order} de ${count}` : `Parte ${order}`;
+      },
       seriesCountLabel: (n) => (n === 1 ? "1 publicação" : `${n} publicações`),
       searchLabel: "Buscar publicações",
       searchPlaceholder: "Buscar por título, tema ou texto...",
@@ -32,7 +35,6 @@
       sortLabel: "Ordenar publicações",
       sortNewest: "Mais recentes",
       sortOldest: "Mais antigos",
-      sortSeries: "Ordem da série",
       activeTagPrefix: "Tag",
       activeSeriesPrefix: "Série",
       removeFilter: "Remover filtro",
@@ -62,7 +64,10 @@
       allCategories: "All",
       seriesHeading: "Series",
       seriesBadge: "Series",
-      seriesPartLabel: (order, count) => (count ? `Part ${order} of ${count}` : `Part ${order}`),
+      seriesPartLabel: (order, count) => {
+        if (order == null) return "";
+        return count ? `Part ${order} of ${count}` : `Part ${order}`;
+      },
       seriesCountLabel: (n) => (n === 1 ? "1 essay" : `${n} essays`),
       searchLabel: "Search publications",
       searchPlaceholder: "Search by title, topic, or excerpt...",
@@ -74,7 +79,6 @@
       sortLabel: "Sort publications",
       sortNewest: "Newest first",
       sortOldest: "Oldest first",
-      sortSeries: "Series order",
       activeTagPrefix: "Tag",
       activeSeriesPrefix: "Series",
       removeFilter: "Remove filter",
@@ -111,6 +115,15 @@
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
+  }
+
+  /* Ordenação temporal crescente (data ISO, horário GMT e id como desempate) */
+  function compareChronological(a, b) {
+    return (
+      String(a.date || "").localeCompare(String(b.date || "")) ||
+      String(a.timeGmt || "").localeCompare(String(b.timeGmt || "")) ||
+      String(a.id || "").localeCompare(String(b.id || ""))
+    );
   }
 
   /* Converte YYYY-MM-DD diretamente, evitando o deslocamento de fuso UTC-3 */
@@ -177,18 +190,22 @@
     if (urlParams.get("q")) state.query = urlParams.get("q");
     if (urlParams.get("sort")) {
       const s = urlParams.get("sort");
-      if (s === "newest" || s === "oldest" || s === "series") {
+      if (s === "newest" || s === "oldest") {
         state.sort = s;
+        state.manualSort = true;
+      } else if (s === "series") {
+        state.sort = "oldest";
         state.manualSort = true;
       }
     } else if (state.series) {
-      state.sort = "series";
+      state.sort = "oldest";
     }
 
     let payload = null;
     let langPosts = [];
     let categoryMap = new Map();
     let seriesMap = new Map();
+    let seriesRankMap = new Map();
     let activeCategories = [];
     let activeSeries = [];
     let hasResearch = false;
@@ -243,17 +260,9 @@
         return true;
       });
 
-      filtered.sort((a, b) => {
-        if (state.sort === "series" && state.series) {
-          const oa = a.seriesOrder == null ? 9999 : a.seriesOrder;
-          const ob = b.seriesOrder == null ? 9999 : b.seriesOrder;
-          if (oa !== ob) return oa - ob;
-        }
-        if (state.sort === "oldest") {
-          return a.date.localeCompare(b.date) || a.id.localeCompare(b.id);
-        }
-        return b.date.localeCompare(a.date) || a.id.localeCompare(b.id);
-      });
+      filtered.sort((a, b) => (
+        state.sort === "oldest" ? compareChronological(a, b) : compareChronological(b, a)
+      ));
 
       return filtered;
     }
@@ -303,7 +312,7 @@
             state.series = id;
             state.category = "";
             state.tag = "";
-            if (!state.manualSort) state.sort = "series";
+            if (!state.manualSort) state.sort = "oldest";
           }
           renderAll({ scrollToToolbar: Boolean(state.series) });
         });
@@ -352,10 +361,6 @@
         </select>
       ` : "";
 
-      const seriesOptionHtml = state.series ? `
-        <option value="series"${state.sort === "series" ? " selected" : ""}>${escapeHtml(t.sortSeries)}</option>
-      ` : "";
-
       toolbarEl.innerHTML = `
         <div class="blog-toolbar-row">
           <div class="blog-filter-group" role="group" aria-label="${escapeHtml(t.allCategories)}">
@@ -388,7 +393,6 @@
             ${typeSelectHtml}
             <label class="blog-sr-only" for="blog-sort-select">${escapeHtml(t.sortLabel)}</label>
             <select id="blog-sort-select" class="blog-select" aria-label="${escapeHtml(t.sortLabel)}">
-              ${seriesOptionHtml}
               <option value="newest"${state.sort === "newest" ? " selected" : ""}>${escapeHtml(t.sortNewest)}</option>
               <option value="oldest"${state.sort === "oldest" ? " selected" : ""}>${escapeHtml(t.sortOldest)}</option>
             </select>
@@ -551,10 +555,14 @@
 
         const contextItems = [];
         if (serObj) {
-          const partTxt = t.seriesPartLabel(post.seriesOrder, serObj.totalPlanned);
+          const temporalOrder = seriesRankMap.get(post.id);
+          const partTxt = serObj.totalPlanned
+            ? t.seriesPartLabel(temporalOrder, serObj.totalPlanned)
+            : "";
+          const labelTxt = partTxt ? `${serObj.title[lang]} · ${partTxt}` : serObj.title[lang];
           contextItems.push(`
             <button type="button" class="blog-series-tag" data-card-series="${escapeHtml(serObj.id)}">
-              ${escapeHtml(serObj.title[lang])} · ${escapeHtml(partTxt)}
+              ${escapeHtml(labelTxt)}
             </button>
           `);
         }
@@ -622,7 +630,7 @@
         btn.addEventListener("click", () => {
           state.series = btn.getAttribute("data-card-series");
           state.category = "";
-          if (!state.manualSort) state.sort = "series";
+          if (!state.manualSort) state.sort = "oldest";
           renderAll({ scrollToToolbar: true });
         });
       });
@@ -680,6 +688,19 @@
         categoryMap = new Map((data.categories || []).map((c) => [c.id, c]));
         seriesMap = new Map((data.series || []).map((s) => [s.id, s]));
 
+        /* Posição temporal (1..N) calculada sobre todo o acervo, preservando a ordem entre idiomas */
+        seriesRankMap = new Map();
+        const postsBySeries = new Map();
+        (data.posts || []).forEach((p) => {
+          if (!p.series) return;
+          if (!postsBySeries.has(p.series)) postsBySeries.set(p.series, []);
+          postsBySeries.get(p.series).push(p);
+        });
+        postsBySeries.forEach((items) => {
+          items.sort(compareChronological);
+          items.forEach((p, idx) => seriesRankMap.set(p.id, idx + 1));
+        });
+
         langPosts = (data.posts || [])
           .filter((p) => p.translations && p.translations[lang])
           .map((p) => Object.assign({}, p, { tr: p.translations[lang] }));
@@ -706,7 +727,7 @@
         if (state.category && !usedCategories.has(state.category)) state.category = "";
         if (state.series && !countsBySeries.has(state.series)) {
           state.series = "";
-          if (state.sort === "series") state.sort = "newest";
+          if (!state.manualSort) state.sort = "newest";
         }
         if (state.type === "research" && !hasResearch) state.type = "";
 
