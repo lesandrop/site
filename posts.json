@@ -11,7 +11,7 @@
       "link": "https://lesandrop.github.io/site/opinion/index.html",
       "selfUrl": "https://lesandrop.github.io/site/feed.xml",
       "language": "pt-BR",
-      "description": "Ciência, educação e reflexões sociais",
+      "description": "Ciência, tecnologia, educação, cultura e reflexões sociais",
       "image": {
         "url": "https://lesandrop.github.io/site/img/lesandro-ponciano-icon.png",
         "width": 96,
@@ -25,7 +25,7 @@
       "link": "https://lesandrop.github.io/site/opinion/academizando-global-essays.html",
       "selfUrl": "https://lesandrop.github.io/site/feed-en.xml",
       "language": "en",
-      "description": "Science, education and social reflections",
+      "description": "Science, technology, education, culture and social reflections",
       "image": {
         "url": "https://lesandrop.github.io/site/img/lesandro-ponciano-icon.png",
         "width": 96,
@@ -37,15 +37,15 @@
   },
   "categories": [
     {
-      "id": "tecnologia-sociedade",
+      "id": "sociedade-educacao",
       "order": 4,
       "label": {
-        "pt": "Tecnologia e Sociedade",
-        "en": "Technology and Society"
+        "pt": "Sociedade e Educação",
+        "en": "Society and Education"
       },
       "description": {
-        "pt": "Inteligência artificial, redes digitais, algoritmos e impactos culturais da tecnologia.",
-        "en": "Artificial intelligence, digital networks, algorithms, and cultural impacts of technology."
+        "pt": "Impactos sociais da tecnologia, ensino, extensão universitária, ética e reflexões sobre a vida contemporânea.",
+        "en": "Social impacts of technology, teaching, university outreach, ethics, and reflections on contemporary life."
       },
       "color": "#097DD5"
     },
@@ -63,15 +63,15 @@
       "color": "#8B4A3A"
     },
     {
-      "id": "ciencia-educacao",
+      "id": "ciencia-tecnologia",
       "order": 1,
       "label": {
-        "pt": "Ciência e Educação",
-        "en": "Science and Education"
+        "pt": "Ciência e Tecnologia",
+        "en": "Science and Technology"
       },
       "description": {
-        "pt": "Prática científica, ciência cidadã, pesquisa acadêmica, ensino e extensão.",
-        "en": "Scientific practice, citizen science, academic research, teaching, and outreach."
+        "pt": "Prática científica, ciência cidadã, inteligência artificial, sistemas digitais e pesquisa aplicada.",
+        "en": "Scientific practice, citizen science, artificial intelligence, digital systems, and applied research."
       },
       "color": "#24745C"
     },
@@ -79,8 +79,8 @@
       "id": "acontecimentos-eventos",
       "order": 2,
       "label": {
-        "pt": "Acontecimentos e eventos",
-        "en": "Events and happenings"
+        "pt": "Acontecimentos e Eventos",
+        "en": "Events and Happenings"
       },
       "description": {
         "pt": "Datas marcantes, seminários, palestras, retrospectivas, marcos pessoais e eventos climáticos.",
@@ -104,7 +104,7 @@
         "pt": "Série de análises e relatos de experiências sobre os 10 anos da defesa do meu doutorado e o que aconteceu depois.",
         "en": "A series of analyses and experiences reflecting on the 10 years since my doctoral defense and what has happened since."
       },
-      "category": "ciencia-educacao"
+      "category": "ciencia-tecnologia"
     },
     {
       "id": "mudancas-climaticas",
@@ -120,7 +120,7 @@
         "pt": "Reflexões e informações relevantes à conscientização sobre as mudanças climáticas e ao avanço das ações climáticas.",
         "en": "Reflections and information relevant to raising awareness about climate change and advancing climate action."
       },
-      "category": "ciencia-educacao"
+      "category": "ciencia-tecnologia"
     },
     {
       "id": "tempos-ruidosos",
@@ -136,7 +136,7 @@
         "pt": "Série em 5 ensaios sobre trends, fragmentação da vida, declínio do querer saber, ilusão de competência e futuros hipotéticos.",
         "en": "A 5-part essay series on fleeting trends, the fragmentation of life, the decline of the will to know, seductive illusions, and hypothetical futures."
       },
-      "category": "tecnologia-sociedade"
+      "category": "sociedade-educacao"
     }
   ],
   "formats": {
@@ -161,7 +161,7 @@
     {
       "id": "um-ano-no-lsd-ufcg",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
@@ -222,7 +222,7 @@
     {
       "id": "tempos-ruidosos-5",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": "tempos-ruidosos",
       "seriesOrder": 5,
       "tags": [
@@ -261,7 +261,7 @@
     {
       "id": "tempos-ruidosos-4",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": "tempos-ruidosos",
       "seriesOrder": 4,
       "tags": [
@@ -301,7 +301,7 @@
     {
       "id": "tempos-ruidosos-3",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": "tempos-ruidosos",
       "seriesOrder": 3,
       "tags": [
@@ -341,7 +341,7 @@
     {
       "id": "tempos-ruidosos-2",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": "tempos-ruidosos",
       "seriesOrder": 2,
       "tags": [
@@ -381,7 +381,7 @@
     {
       "id": "tempos-ruidosos-1",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": "tempos-ruidosos",
       "seriesOrder": 1,
       "tags": [
@@ -421,7 +421,7 @@
     {
       "id": "github-classroom-retirement",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -460,7 +460,7 @@
     {
       "id": "engagement-beyond-clicks-and-likes",
       "type": "research",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
@@ -499,7 +499,7 @@
     {
       "id": "agente-ia-substitui-artigo",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -622,7 +622,7 @@
     {
       "id": "estudantes-engenharia-de-software",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -662,7 +662,7 @@
     {
       "id": "a-internet-esta-chata",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -702,7 +702,7 @@
     {
       "id": "livro-ciencia-cidada-alan-irwin",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -740,7 +740,7 @@
     {
       "id": "phd-10-years-after",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": "dez-doutorado",
       "seriesOrder": null,
       "tags": [
@@ -847,7 +847,7 @@
     {
       "id": "ia-conquista-universo-digital",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -877,7 +877,7 @@
     {
       "id": "how-citizens-engage-climate-authorities",
       "type": "research",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -979,7 +979,7 @@
     {
       "id": "defendendo-mundo-velho",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1008,7 +1008,7 @@
     {
       "id": "de-onde-saiu-isso",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1038,7 +1038,7 @@
     {
       "id": "forca-persistencia-faz-sentido",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1067,7 +1067,7 @@
     {
       "id": "modelo-elon-musk",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1158,7 +1158,7 @@
     {
       "id": "mastodon-ainda-pouco-usado",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1188,7 +1188,7 @@
     {
       "id": "dever-de-testemunhar",
       "type": "essay",
-      "category": "literatura-cultura",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1217,7 +1217,7 @@
     {
       "id": "masterclass-cepal-onu-liber",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1248,7 +1248,7 @@
     {
       "id": "casos-questao-pesquisa-mestrado",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1278,7 +1278,7 @@
     {
       "id": "sustentabilidade-psvs24",
       "type": "essay",
-      "category": "acontecimentos-eventos",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1308,7 +1308,7 @@
     {
       "id": "analfabetismo-visualizacao-vermelho-azul",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1427,7 +1427,7 @@
     {
       "id": "autoridades-climaticas-redes-sociais",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
@@ -1457,7 +1457,7 @@
     {
       "id": "citizen-authority-communication",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": "mudancas-climaticas",
       "seriesOrder": null,
       "tags": [
@@ -1487,7 +1487,7 @@
     {
       "id": "humano-computacao-e-interacao",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1547,7 +1547,7 @@
     {
       "id": "ia-ciencia-cidada",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1606,7 +1606,7 @@
     {
       "id": "ia-avaliacao-pesquisas-brasil",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1695,7 +1695,7 @@
     {
       "id": "usando-mastodon",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1725,7 +1725,7 @@
     {
       "id": "twitter-e-a-contradicao",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1755,7 +1755,7 @@
     {
       "id": "primeiro-laboratorio-de-pesquisa",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1843,7 +1843,7 @@
     {
       "id": "ascensao-ciencia-cidada",
       "type": "essay",
-      "category": "ciencia-educacao",
+      "category": "ciencia-tecnologia",
       "series": null,
       "seriesOrder": null,
       "tags": [
@@ -1872,7 +1872,7 @@
     {
       "id": "aaron-swartz-tecnologia",
       "type": "essay",
-      "category": "tecnologia-sociedade",
+      "category": "sociedade-educacao",
       "series": null,
       "seriesOrder": null,
       "tags": [
