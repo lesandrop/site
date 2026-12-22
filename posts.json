@@ -158,6 +158,45 @@
     }
   },
   "posts": [
+        {
+      "id": "pulso-do-sistema-de-alertas",
+      "type": "essay",
+      "category": "ciencia-tecnologia",
+      "series": "mudancas-climaticas,
+      "seriesOrder": null,
+      "tags": [
+        "alertas-publicos",
+        "defesa-civil",
+        "cap",
+        "clima",
+        "lsd-ufcg"
+      ],
+      "formats": [],
+      "featured": true,
+      "date": "2026-12-22",
+      "timeGmt": "10:00:00",
+      "author": "Lesandro Ponciano",
+      "image": {
+        "url": "https://lesandrop.github.io/site/img/pulso-screenshots/Pulso-do-Sistema-de-Alertas-Brasileiro-Perigos-dez2026.png",
+        "width": null,
+        "height": null,
+        "alt": {
+          "pt": "Matriz de calor de perigos alertados por severidade no Pulso do Sistema de Alertas Brasileiro",
+          "en": "Heatmap of hazards warned by severity on the Brazilian Alert System Pulse"
+        }
+      },
+      "translations": {
+        "pt": {
+          "title": "O que acontece depois que um alerta passa? Conheça o Pulso do Sistema de Alertas",
+          "description": "Conheça o conceito, o funcionamento e a utilidade do Pulso do Sistema de Alertas: uma ferramenta analítica e retrospectiva para explorar alertas públicos da Defesa Civil no Brasil, do panorama nacional ao registro municipal.",
+          "url": "https://lesandrop.github.io/site/opinion/conheca-pulso-do-sistema-de-alertas.html",
+          "guid": "https://lesandrop.github.io/site/opinion/conheca-pulso-do-sistema-de-alertas.html",
+          "path": "./conheca-pulso-do-sistema-de-alertas.html",
+          "pubDateRfc822": "Tue, 22 Dec 2026 10:00:00 GMT",
+          "rssCategory": "Blog Academizando"
+        }
+      }
+    },
     {
       "id": "um-ano-no-lsd-ufcg",
       "type": "essay",
@@ -172,7 +211,7 @@
         "seca"
       ],
       "formats": [],
-      "featured": true,
+      "featured": false,
       "date": "2026-12-18",
       "timeGmt": "10:00:00",
       "author": "Lesandro Ponciano",
@@ -232,7 +271,7 @@
         "assimetria"
       ],
       "formats": [],
-      "featured": true,
+      "featured": false,
       "date": "2026-11-07",
       "timeGmt": "10:00:00",
       "author": "Lesandro Ponciano",
@@ -470,7 +509,7 @@
         "credibilidade"
       ],
       "formats": [],
-      "featured": true,
+      "featured": false,
       "date": "2026-05-24",
       "timeGmt": "10:00:00",
       "author": "Lesandro Ponciano",
