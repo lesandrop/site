@@ -86,7 +86,7 @@
 
   <p>O <a href="https://pulso-alertas.lsd.ufcg.edu.br/pulso.html"><strong>Pulso do Sistema de Alertas</strong></a> tem foco analítico e retrospectivo sobre a operação de sistemas públicos de alerta de desastres. O foco principal dessa ferramenta é analisar as notificações enviadas às pessoas, considerando o volume de alertas, o tipo e a severidade dos perigos, além da ordem em que eles foram emitidos. Isso apoia diferentes perfis de uso, como pesquisadores de clima e desastres, comunicadores de risco ao público, jornalistas, gestores locais e cidadãos.</p>
 
-  <h2>Do panorama nacional ao alerta em cada município</h2>
+  <h2>Design do Pulso do Sistema de Alertas: Do panorama nacional ao alerta em cada município</h2>
 
   <p>A parte nacional da ferramenta, que é o painel principal, é chamada de Pulso do Sistema de Alertas Brasileiro. Ele sempre mostra os dados do período corrente, encerrado às 23h59 do dia anterior, e é atualizado diariamente em uma janela deslizante de 30 dias. Ou seja, o painel principal da ferramenta sempre mostra o pulso observado do sistema de alertas no país nos últimos 30 dias.</p>
 
@@ -136,7 +136,7 @@
 
   <p>Vale deixar claro o que a ferramenta <strong>não</strong> faz: ela não substitui os <a href="https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil">canais oficiais da Defesa Civil</a> nem deve ser usada para acompanhar emergências em tempo real. Seu objetivo é olhar para o que já aconteceu, com granularidade temporal de dias, meses e anos.</p>
 
-  <h2>Como a ferramenta apoia diferentes perfis de uso</h2>
+  <h2>Como o Pulso do Sistema de Alertas apoia diferentes perfis de uso</h2>
 
   <p>Em termos de formato, o Pulso do Sistema de Alertas adota uma proposta intermediária entre um <strong>boletim em PDF</strong> e um <strong><em>dashboard</em></strong> interativo. Visualmente, ele lembra um boletim estruturado, pensado para leitura contínua de cima para baixo, mas é interativo e permite combinar filtros e ordenações. Ao mesmo tempo, aproxima-se de um <em>dashboard</em> sem deixar o leitor perdido diante de um painel aberto: a própria página já define uma perspectiva de análise clara: evolução temporal dos alertas, incidência geográfica, tipos de perigos e níveis de severidade. Isso apoia diferentes perfis de uso.</p>
 
@@ -146,13 +146,13 @@
 
   <p>Já para <strong>jornalistas, gestores locais e cidadãos</strong>, o valor está na acessibilidade da checagem. Sem precisar baixar arquivos brutos ou montar planilhas, qualquer pessoa pode verificar quais alertas foram associados à sua cidade, observar a duração e o tipo de perigo de cada ocorrência e contrastar o momento atual com anos anteriores. Em caso de desastres, posteriormente é possível identificar, pelos CAPs, se alertas foram emitidos, em quais horários foram emitidos e a severidade indicada. Também é possível sinalizar dias em que a população foi exposta a uma grande quantidade de alertas, o  que tanto pode indicar uma situação de crise ou de inadequações operacionais.</p>
 
-  <h2>Período recente e histórico preservado em meses concluídos</h2>
+  <h2>Evolução do período recente e histórico preservado no Pulso do Sistema de Alertas</h2>
 
   <p>O acompanhamento diário do Pulso do Sistema de Alertas Brasileiro opera em janela deslizante: a página principal é atualizada uma vez por dia e reúne os últimos 30 dias completos, consolidados até as 23h59 do dia anterior no horário oficial de Brasília (<code>America/Sao_Paulo</code>).</p>
 
   <p>Ao encerramento de cada mês, são gerados <strong>relatórios mensais estáticos</strong>, acessíveis pela barra superior de navegação. Essa divisão cumpre um papel prático importante: enquanto a página inicial traz um recorte detalhado do período corrente, os relatórios concluídos trazem informações detalhadas sobre períodos que já não estão mais no recorte da janela móvel. Isso permite consultar meses passados, comparar o comportamento entre diferentes épocas do ano e manter referências estáveis para análise histórica e citação.</p>
 
-  <h2>De onde vêm os dados e como interpretá-los corretamente</h2>
+  <h2>De onde vêm os dados do Pulso do Sistema de Alertas e como interpretá-los corretamente</h2>
 
   <p>Todos os dados exibidos no Pulso do Sistema de Alertas Brasileiro são públicos e provêm dos alertas emitidos pelos órgãos de Defesa Civil no âmbito do <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12608.htm">Sistema Nacional de Proteção e Defesa Civil (SINPDEC)</a>, distribuídos segundo o padrão internacional <a href="https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html">CAP (<em>Common Alerting Protocol</em>)</a>. A classificação de severidade (Menor, Moderado, Severo ou Extremo) não é alterada nem reclassificada pela ferramenta: ela preserva exatamente o valor informado pela autoridade emissora no campo <code>severity</code> do protocolo.</p>
 
@@ -166,7 +166,7 @@
 
   <p>Detalhes adicionais sobre a metodologia, incluindo o cálculo do período histórico e do <em>z-score</em>, estão reunidos na página de <a href="https://pulso-alertas.lsd.ufcg.edu.br/faq.html">Perguntas Frequentes</a>.</p>
 
-  <h2>O que levou à criação da ferramenta</h2>
+  <h2>O que levou à criação do Pulso do Sistema de Alertas</h2>
 
   <p>Há certamente dois motores específicos que tornaram natural a criação da ferramenta Pulso do Sistema de Alertas: o primeiro é coletivo; o segundo, pessoal. Muitos colegas que atuam em projetos próximos, sabendo que estudo alertas de eventos climáticos e diante da ocorrência de um evento extremo (como o de Juiz de Fora, em fevereiro de 2026), sempre enviam e-mails, ora com links de notícias, perguntando se alertas haviam sido emitidos, ora questionando se eu havia identificado nos dados alertas precoces. Nessas ocasiões, eu envio por e-mail, de forma textual, muito do que o Pulso do Sistema de Alertas oferece. Por fim, pessoalmente, percebi que a ferramenta facilitaria muito minhas próprias análises. Exemplo disso é a sequência de alertas de uma determinada cidade, exibida na Seção 5. Fazer essa análise diretamente nos dados envolve abrir vários arquivos de dias diferentes, identificar a cidade em cada um deles, entre outras etapas. Na ferramenta, isso é processado continuamente e exibido de modo que ajuda muito a entender a sequência dos alertas como reflexo da progressão do evento climático.</p>
 
