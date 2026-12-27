@@ -5,10 +5,10 @@ This repository contains **Lesandro Ponciano's Website**, aggregating his _teach
 The four main parts of the site are:
 1. [Home](https://lesandrop.github.io) (English only)
 1. [Research papers and activities](https://lesandrop.github.io/site/papers/index.html) (English only)
-1. [About](https://lesandrop.github.io/site/papers/index.html) (English only)
+1. [About](https://lesandrop.github.io/site/about/index.html)
 1. [Blog Academizando - Global Essays](https://lesandrop.github.io/site/opinion/index.html) (English only)
-1. [Technical Work](https://lesandrop.github.io/site/technical-work/index.html) (English only)
 1. [Blog Academizando](https://lesandrop.github.io/site/opinion/academizando.html) (Portuguese only)
+1. [Technical Work](https://lesandrop.github.io/site/technical-work/index.html) (English only)
 1. [Teaching](https://lesandrop.github.io/site/teaching/index.html) (English only)
     - [Notas de aulas de Interação Humano-Computador - IHC](https://lesandrop.github.io/site/teaching/IHC/index.html) (Portuguese only)
     - [Notas de aulas de Sistemas Operactionais - SO](https://lesandrop.github.io/site/teaching/SO/index.html) (Portuguese only)
